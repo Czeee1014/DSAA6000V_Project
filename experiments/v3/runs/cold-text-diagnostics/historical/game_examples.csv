@@ -1,0 +1,5 @@
+item_idx,game_name,matching_warm_title_example,targets,tfidf_all_fields_exposure,tfidf_all_fields_hits,tfidf_no_title_exposure,tfidf_no_title_hits,tfidf_tags_genres_exposure,tfidf_tags_genres_hits,tfidf_description_exposure,tfidf_description_hits,whitened_content_exposure,whitened_content_hits,tfidf_minus_whitened_hit_rate,selection
+4128,Miscreated,,666,32543,624,29619,605,5843,291,11521,258,698,22,0.9039039039039038,tfidf_advantage
+563,Tribes: Ascend,,4659,41489,4290,41828,4294,46375,4457,712,101,1244,118,0.8954711311440223,tfidf_advantage
+1064,Fallout 2: A Post Nuclear Role Playing Game,Fallout: A Post Nuclear Role Playing Game,905,149,50,97,26,539,80,9,1,37770,860,-0.8950276243093923,whitened_advantage
+1445,Arma 2: Private Military Company,,1312,666,286,618,333,634,142,0,0,11318,1188,-0.6875,whitened_advantage

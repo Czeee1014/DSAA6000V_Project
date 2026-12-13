@@ -4,3 +4,7 @@ data/** filter=lfs diff=lfs merge=lfs -text
 *.ckpt filter=lfs diff=lfs merge=lfs -text
 *.npy filter=lfs diff=lfs merge=lfs -text
 *.npz filter=lfs diff=lfs merge=lfs -text
+
+# V3 input files are checked against byte-level SHA-256 hashes.
+experiments/v3/configs/*.json -text
+experiments/v3/runs/content-geometry-warm-holdout/heldout_items.csv -text

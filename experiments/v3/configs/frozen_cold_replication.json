@@ -1,0 +1,20 @@
+{
+  "content_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "whitening_exponent": 0.25,
+  "covariance_ridge_mean_eigenvalue_fraction": 0.1,
+  "projected_weight": 0.5,
+  "checkpoint_epoch": 15,
+  "historical_checkpoint": "experiments/v3/runs/schedule15-seed42/best_model.pt",
+  "historical_checkpoint_sha256": "8c6c878a8ebc22b401ded173a71ed981a29ac94cb8b197d929a13c9ad4afdfe0",
+  "fresh_item_seed": 6043,
+  "fresh_item_count": 890,
+  "excluded_previous_holdout": "experiments/v3/runs/content-geometry-warm-holdout/heldout_items.csv",
+  "excluded_previous_holdout_sha256": "855c21f2e055de1b396021bd4839dc27e1eca4acebaa43e073fbc3ee56dd6993",
+  "fresh_training_config": "experiments/v3/configs/schedule_pilot.json",
+  "fresh_learning_rates": [
+    0.0003, 0.0003, 0.0003, 0.0003, 0.0003, 0.0003,
+    0.00015, 0.00015, 0.00015, 0.00015, 0.00015, 0.00015, 0.00015, 0.00015, 0.00015
+  ],
+  "bootstrap_seed": 1643,
+  "bootstrap_replicates": 2000
+}

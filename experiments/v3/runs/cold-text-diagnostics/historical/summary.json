@@ -1,0 +1,57 @@
+{
+  "protocol": "strict_item_cold_start",
+  "split": "historical",
+  "users": 53919,
+  "candidates": 890,
+  "targets": 292617,
+  "warm_items_with_content": 7111,
+  "tfidf_settings": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_document_frequency": 2,
+    "maximum_features": 30000
+  },
+  "ablation_fields": {
+    "tfidf_all_fields": null,
+    "tfidf_no_title": [
+      "genre",
+      "tags",
+      "description"
+    ],
+    "tfidf_tags_genres": [
+      "genre",
+      "tags"
+    ],
+    "tfidf_description": [
+      "description"
+    ]
+  },
+  "bootstrap_seed": 417,
+  "bootstrap_replicates": 1000,
+  "min_game_examples_targets": 100,
+  "title_minus_no_title": {
+    "ndcg20_delta": 0.015803700639364742,
+    "paired_user_ci95": [
+      0.015239334532333632,
+      0.016357473931071773
+    ]
+  },
+  "tfidf_minus_whitened": {
+    "ndcg20_delta": 0.06951146974469646,
+    "paired_user_ci95": [
+      0.06767672200169116,
+      0.07139822400233482
+    ]
+  },
+  "elapsed_seconds": 186.6418741,
+  "data_sha256": {
+    "data/splits/cold_start_rebalanced/warm_train.csv": "1691791fd9729002dad4cef527023cb82181903112d1e81bcf5bb8726bc4de17",
+    "data/splits/cold_start_rebalanced/cold_test_candidates.csv": "11d96773b025ff2c062ecae7e67a536816b11410a946dcf8ed937a3e796ed876",
+    "data/splits/cold_start_rebalanced/cold_test_interactions_content.csv": "f62a252045c35987c88687186f8386688fc37d9a9f67ca7e5747d826e4618745",
+    "data/processed/content_embeddings/content_features.csv": "ad0ad614e413452817b0abc44b4d8c1ec00aee0da2efa4819c9753083881c936",
+    "data/processed/content_embeddings/game_embeddings.npy": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+    "experiments/v3/configs/teacher_feedback.json": "f81b796b26fdf9a19813e540ed5f3f7e9efc89705f432fae43554060ac9087b3"
+  }
+}

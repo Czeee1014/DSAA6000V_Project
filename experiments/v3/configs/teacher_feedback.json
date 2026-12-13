@@ -1,0 +1,18 @@
+{
+  "protocols": {
+    "strict_item_cold_start": "Item-disjoint holdout with zero training interactions for every candidate",
+    "interaction_sparsity": "Nested retained training edges with full-catalog ranking and degree-stratified metrics"
+  },
+  "content_knn": {
+    "neighbors_per_candidate": 128,
+    "cosine_kernel_scale": 12.0
+  },
+  "tfidf_profile": {
+    "ngram_range": [1, 2],
+    "min_document_frequency": 2,
+    "maximum_features": 30000
+  },
+  "degree_routing": {
+    "full_collaborative_degree": 6
+  }
+}
