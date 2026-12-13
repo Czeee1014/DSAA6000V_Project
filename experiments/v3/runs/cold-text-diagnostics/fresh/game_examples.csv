@@ -1,0 +1,5 @@
+item_idx,game_name,matching_warm_title_example,targets,tfidf_all_fields_exposure,tfidf_all_fields_hits,tfidf_no_title_exposure,tfidf_no_title_hits,tfidf_tags_genres_exposure,tfidf_tags_genres_hits,tfidf_description_exposure,tfidf_description_hits,whitened_content_exposure,whitened_content_hits,tfidf_minus_whitened_hit_rate,selection
+2869,theHunter Classic,,4801,44027,4605,41270,4465,48041,4702,15803,1873,2060,199,0.9177254738596126,tfidf_advantage
+2904,Abyss Odyssey,,354,30583,330,29672,327,560,16,49277,354,203,31,0.844632768361582,tfidf_advantage
+324,DOOM 3 Resurrection of Evil,,317,2479,68,3636,83,1053,39,0,0,12579,262,-0.61198738170347,whitened_advantage
+859,STAR WARS™ - Dark Forces,STAR WARS™ Republic Commando™,1041,307,84,179,52,622,97,20,11,8319,715,-0.6061479346781941,whitened_advantage

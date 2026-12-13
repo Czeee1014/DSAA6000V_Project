@@ -1,0 +1,891 @@
+item_idx,game_name,matching_warm_title_example,targets,tfidf_all_fields_exposure,tfidf_all_fields_hits,tfidf_no_title_exposure,tfidf_no_title_hits,tfidf_tags_genres_exposure,tfidf_tags_genres_hits,tfidf_description_exposure,tfidf_description_hits,whitened_content_exposure,whitened_content_hits
+25,Red Orchestra: Ostfront 41-45,Red Orchestra 2: Heroes of Stalingrad with Rising Storm,815,23419,698,26140,711,2302,133,46564,805,7259,489
+34,DEFCON,,1483,23,13,20,11,267,28,25,13,1473,82
+41,Space Empires V,Space Empires IV Deluxe,76,239,7,285,10,512,13,276,4,5361,44
+67,Gumboy - Crazy Adventures™,Gumboy - Crazy Adventures™,58,2,1,2,1,87,0,7,5,76,1
+82,ThreadSpace: Hyperbol,,8,55,0,49,0,143,0,1270,0,1548,2
+86,X2: The Threat,,84,24,1,20,1,13,1,144,1,1056,16
+98,Xpand Rally,Xpand Rally Xtreme,42,82,2,82,2,88,2,163,3,257,4
+114,AstroPop Deluxe,,27,6,2,2,0,48,10,0,0,35,5
+119,Feeding Frenzy 2 Deluxe,,149,2,0,2,0,8,1,1,0,547,9
+122,Iggle Pop Deluxe,,13,4,1,1,0,39,6,1,0,74,1
+123,Pizza Frenzy Deluxe,,28,0,0,0,0,38,9,2,0,167,3
+140,Escape Rosecliff Island,,55,7,1,7,1,5,1,20,0,46,2
+141,Mystery P.I. - Lost in Los Angeles,The Mystery of a Lost Planet,9,5,0,4,0,11,1,4,0,84,1
+148,Aliens versus Predator Classic 2000,,436,324,5,281,3,3623,82,75,1,882,47
+160,Garry's Mod,,41237,47144,37083,46299,36636,8357,7031,27552,21821,6525,5780
+176,"Warhammer® 40,000: Dawn of War® - Dark Crusade","Warhammer® 40,000: Dawn of War® - Game of the Year Edition",1921,2849,1056,2616,936,1249,550,1407,553,2416,934
+187,Cossacks: European Wars,,36,37,1,31,1,63,6,43,1,492,8
+208,The Longest Journey,,164,64,1,80,1,700,41,3,0,510,4
+218,Bullet Candy,,75,23,0,24,0,1,0,48,0,1104,4
+234,Rogue Trooper,,49,93,0,80,0,6022,22,21,0,825,6
+236,Jade Empire™: Special Edition,,226,373,11,327,6,684,16,48,0,320,4
+248,Two Worlds II HD,Two Worlds II Castle Defense,945,1510,150,1129,111,4741,244,1342,32,1705,44
+250,Sid Meier's Railroads!,Sid Meier's Civilization® III Complete,458,174,12,91,5,47,3,143,5,689,48
+259,X-COM: Enforcer,,153,16,1,15,1,333,3,38,1,1673,39
+264,Death Track®: Resurrection,,36,17,0,23,0,122,0,43,0,308,1
+271,Call of Duty® 4: Modern Warfare®,Call of Duty®: Modern Warfare® 2,1625,17623,1132,17344,1122,23425,1194,14100,950,23514,1301
+275,Tomb Raider: Anniversary,Tomb Raider: Legend,502,428,81,369,70,328,51,289,51,3847,255
+302,Geometry Wars: Retro Evolved,Geometry Wars™ 3: Dimensions Evolved,394,13,0,14,0,5,0,66,0,637,7
+312,BioShock Infinite,,9397,608,217,483,159,4136,1680,99,25,359,169
+314,Freedom Force vs. the Third Reich,Freedom Force,96,24,0,19,0,293,3,38,0,12237,31
+316,Axel & Pixel,,37,0,0,0,0,13,0,16,0,21,0
+319,Return to Castle Wolfenstein,,630,9277,358,9040,353,2435,159,219,8,4303,235
+324,DOOM 3 Resurrection of Evil,,317,2479,68,3636,83,1053,39,0,0,12579,262
+330,Supreme Commander,Supreme Commander: Forged Alliance,820,67,7,47,5,1078,119,10,2,1413,182
+402,Larva Mortus,,140,7,0,6,0,14,0,3,0,70,1
+413,Maelstrom: The Battle for Earth Begins,,23,9,0,33,0,249,2,0,0,156,0
+418,Grand Theft Auto III,Grand Theft Auto: Vice City,1134,4879,508,8771,641,7002,543,0,0,13327,821
+420,Grand Theft Auto: San Andreas,Grand Theft Auto: Vice City,3927,5546,1144,10021,1603,12261,2054,0,0,11427,2001
+428,Grand Theft Auto IV: The Complete Edition,Grand Theft Auto: Vice City,8693,1349,1092,1178,963,5758,1438,2430,1900,2416,1462
+443,SlamIt Pinball Big Score,,30,1,0,1,0,8,0,20,0,52,1
+450,Prison Tycoon 3™: Lockdown,,46,1,0,1,0,185,4,13,0,307,1
+453,Mahjongg Investigations: Under Suspicion,,3,1,0,3,0,48,1,7,0,47,0
+465,Overlord™: Raising Hell,,515,149,42,136,36,178,3,484,119,694,73
+510,Silent Hunter®: Wolves of the Pacific U-Boat Missions,Silent Hunter®: Wolves of the Pacific,20,92,6,105,6,35,2,298,9,90,7
+515,The Settlers®: Heritage of Kings,,22,12,0,33,0,15,0,0,0,93,1
+519,Brothers in Arms: Hell's Highway™,Brothers in Arms: Road to Hill 30™,192,3382,105,3463,106,715,39,4399,97,7474,141
+522,AaAaAA!!! - A Reckless Disregard for Gravity,,377,15,0,13,0,49,0,24,0,738,3
+527,Oddworld: Abe's Exoddus®,Oddworld: Abe's Oddysee®,603,15,5,11,2,9,2,19,3,169,39
+532,Luxor 2,,14,1,1,1,1,37,2,1,1,827,4
+609,Biozone,,3,2,0,2,0,147,0,49,0,200,0
+625,S.T.A.L.K.E.R.: Clear Sky,,782,3058,240,2421,204,2884,179,560,83,37,3
+626,Red Faction,Red Faction Guerrilla Steam Edition,755,263,6,242,3,6249,223,216,1,1389,121
+660,Tom Clancy's EndWar™,Tom Clancy's Rainbow Six® Vegas,116,1755,33,2005,35,7,0,5340,47,8213,70
+677,Rogue Warrior,,118,727,2,694,2,46,0,1395,6,642,3
+682,Fallout 3: Game of the Year Edition,,5629,12199,3170,11214,2927,13973,3548,6600,1317,11803,2929
+735,Trainz™ Simulator 12,,215,73,5,59,4,51,5,165,6,299,13
+741,Command & Conquer: Red Alert 3 - Uprising,Command & Conquer 3: Tiberium Wars,1479,154,14,143,10,612,59,246,14,285,29
+751,Overgrowth,,738,2469,58,1994,52,365,7,121,0,984,24
+757,Europa Universalis III Complete,Europa Universalis: Rome - Gold Edition,548,3297,185,3105,180,1078,83,7474,260,903,89
+758,Knights of Honor,,78,42,1,36,1,56,2,10,0,554,13
+765,Supreme Ruler 2020 Gold,Supreme Ruler: Cold War,31,42,1,46,1,24,0,92,0,889,12
+782,Dangerous High School Girls in Trouble!™,,44,13,0,15,0,109,0,42,0,48,0
+807,Wallace & Gromit’s Grand Adventures,,167,8,1,7,1,18,0,61,1,37,3
+833,Nancy Drew®: Ghost Dogs of Moon Lake,Nancy Drew®: Danger by Design,8,10,6,12,6,31,3,15,6,26,4
+840,Nancy Drew®: The Phantom of Venice,Nancy Drew®: Danger by Design,7,9,3,9,3,15,2,13,4,115,3
+843,Raycatcher,,8,2,0,2,0,12,1,17,0,65,0
+845,Chainz 2: Relinked,,5,4,0,6,0,25,0,1,0,59,0
+859,STAR WARS™ - Dark Forces,STAR WARS™ Republic Commando™,1041,307,84,179,52,622,97,20,11,8319,715
+864,LEGO® Indiana Jones™ 2: The Adventure Continues,LEGO® Indiana Jones™: The Original Adventures,49,2249,16,2710,16,356,4,2076,10,635,8
+865,Monkey Island™ 2 Special Edition: LeChuck’s Revenge™,,222,103,18,106,16,39,6,605,41,180,25
+881,F-22 Lightning 3,,7,0,0,0,0,51,1,2,0,652,2
+903,Zeit²,,10,7,0,5,0,2,0,28,0,203,0
+906,From Dust,,1419,6,0,5,0,9,0,6,0,471,12
+912,Time of Shadows,,3,1,0,1,0,1090,1,6,0,137,0
+916,Broken Sword 3 - the Sleeping Dragon,Broken Sword 2 - the Smoking Mirror: Remastered,40,6,1,8,0,14,0,78,0,105,4
+929,ARMA 2,,12349,5480,4242,4648,3600,696,364,13063,8538,6590,4699
+950,Massive Assault: Phantom Renaissance,Massive Assault,2,9,0,13,0,989,2,41,0,5235,2
+972,The Ball,,601,214,3,201,4,196,3,161,2,115,1
+1001,Ninja Blade,,31,13,0,32,0,26,0,0,0,225,0
+1013,Zenerchi®,,1,0,0,0,0,57,0,5,0,6,0
+1015,DinerTown Detective Agency™,,4,0,0,0,0,3,0,4,0,78,0
+1024,"Time Gentlemen, Please! and Ben There, Dan That! Special Edition  Double Pack","Time Gentlemen, Please! and Ben There, Dan That! Special Edition  Double Pack",336,25,15,22,12,55,3,58,35,57,13
+1027,Darkest of Days,,55,1510,3,2447,6,454,3,0,0,1329,9
+1047,Build-A-Lot 2: Town of the Year,Build-A-Lot 3: Passport to Europe,3,5,0,4,0,212,0,8,0,66,0
+1065,Fallout Tactics: Brotherhood of Steel,,485,62,10,80,10,1564,79,4,0,5568,176
+1067,Sacrifice,,83,0,0,0,0,8,0,5,0,386,0
+1071,Earthworm Jim 2,Earthworm Jim 3D,28,1,0,4,0,83,2,1,0,123,3
+1074,Toki Tori,Toki Tori 2+,652,41,3,48,3,44,4,20,1,209,19
+1083,FINAL FANTASY VIII,FINAL FANTASY VII,579,113,17,47,5,153,24,108,0,466,44
+1096,Painkiller: Black Edition,,415,18,0,16,0,8936,138,70,4,2011,120
+1115,ItzaBitza,,1,6,0,6,0,4,0,158,0,150,0
+1119,Secret Files: Tunguska,Secret Files 2: Puritas Cordis,12,6,0,5,0,25,0,20,0,15,0
+1135,Stronghold Crusader HD,Stronghold Crusader 2,370,223,15,238,16,262,15,129,9,912,42
+1144,Altitude,,843,17246,248,13348,179,2125,91,12542,109,334,5
+1173,East India Company: Privateer,East India Company,20,3,0,39,1,349,8,0,0,13,2
+1180,Magicka,,10560,6606,2340,9206,3293,10138,2964,796,154,149,45
+1186,Victoria I Complete,,60,311,14,280,12,361,13,463,17,1336,31
+1189,World of Zoo,,56,14,1,13,1,45,0,23,1,154,3
+1193,M.U.D. TV,,57,18,0,13,0,397,7,58,0,32,0
+1204,STCC The Game 2 – Expansion Pack for RACE 07,,41,170,10,249,10,165,10,0,0,464,16
+1206,GT Power Pack – Expansion Pack for RACE 07,,36,134,14,245,17,162,16,0,0,283,20
+1214,Fortix,,313,3,0,8,0,0,0,19,0,90,2
+1222,Dead Rising® 2,Dead Rising 2: Off the Record,1651,9131,737,9942,783,6807,501,1391,62,33360,1366
+1251,Still Life,,75,2,1,2,1,15,1,1,0,309,13
+1255,Wasteland Angel,,75,7,0,5,0,2,0,45,0,193,2
+1259,Grotesque Tactics 2 – Dungeons and Donuts,Grotesque Tactics: Evil Heroes,43,3,0,6,0,98,2,27,1,160,5
+1260,Swarm Arena,,42,3,0,3,0,41,0,6,0,482,0
+1261,Ironclads: American Civil War,Ironclads 2: American Civil War,10,3,0,3,0,11,0,11,0,327,1
+1266,Dark Fall: Lost Souls,Dark Fall: The Journal,55,4,0,4,0,7,0,11,0,110,1
+1268,Making History II: The War of the World,Making History: The Calm & the Storm,66,264,10,237,10,764,18,190,7,2566,26
+1274,Escape From Paradise,,2,5,0,5,0,3470,0,24,0,98,0
+1283,Dragon Age™: Origins Awakening,Dragon Age: Origins - Ultimate Edition,56,592,0,825,2,836,2,0,0,1194,0
+1284,Dead Space™ 2,Dead Space,1304,913,88,911,87,11387,746,21,0,805,63
+1285,Medal of Honor™,Medal of Honor: Airborne,2263,1812,871,1804,858,6009,279,1256,719,6089,882
+1300,Assassin’s Creed® Brotherhood,Assassin's Creed® Revelations,1871,3929,553,3846,505,860,164,2110,176,2879,463
+1303,Anno 2070™,,1550,13,2,24,2,44,3,350,21,52,6
+1320,CreaVures,,28,11,1,11,1,5,0,16,1,90,2
+1359,Saints Row: The Third Initiation Station,Saints Row 2,163,1387,17,14613,58,20172,76,0,0,784,11
+1361,NyxQuest: Kindred Spirits,,35,11,0,10,0,13,0,16,0,17,0
+1373,Jagged Alliance - Back in Action,Jagged Alliance 2 Gold,266,242,16,383,18,959,28,201,6,583,16
+1384,A Game of Thrones - Genesis,Game of Thrones,153,3,0,2,0,37,0,19,0,572,22
+1386,The Next BIG Thing,,30,14,2,14,2,52,5,10,0,186,2
+1388,Luxor: 5th Passage,,18,4,1,5,1,10,1,8,1,19,1
+1395,Lucid,,101,5,0,8,0,9,0,4,0,30,1
+1420,BIT.TRIP BEAT,BIT.TRIP VOID,688,38,8,25,4,21,1,16,1,976,44
+1427,Theatre of War 3: Korea,Theatre of War 2: Africa 1943,61,54,1,56,1,7,0,62,0,1353,36
+1429,Ride 'em Low,,16,29,0,32,0,130,2,45,1,173,3
+1430,Kaptain Brawe: A Brawe New World,,17,20,1,17,1,148,0,13,1,34,0
+1448,ARMA: Gold Edition,,217,3934,80,3057,71,2345,54,1431,14,10860,113
+1450,Dungeon Defenders,,5748,45926,5481,43994,5411,17473,3247,50298,5575,4678,1004
+1461,Governor of Poker 2 - Premium Edition,Governor of Poker 2,33,9,1,29,1,6,0,0,0,1161,1
+1466,Worms Ultimate Mayhem,,1048,31301,903,30290,883,2466,141,51288,1038,3514,247
+1468,Worms,,137,141,6,120,5,78,0,459,8,862,21
+1472,Evochron Mercenary,,188,717,13,487,9,122,6,1936,11,808,4
+1473,Crazy Taxi,,241,59,0,148,0,46,0,0,0,211,4
+1496,Bejeweled® 3,,469,117,1,59,2,13,0,700,0,71,6
+1553,Steel Storm: Burning Retribution,,369,218,0,339,3,20,0,799,1,3856,28
+1556,Nexuiz,,702,486,3,443,2,197,1,121,0,2826,53
+1560,Kohan: Immortal Sovereigns,,13,285,3,363,3,45,1,6629,5,134,1
+1576,Renegade Ops,,355,2537,11,2802,14,680,2,781,2,16899,130
+1589,3D-Coat V4.8,,17,27,0,24,0,4,0,0,0,18,0
+1601,Inside a Star-filled Sky,,41,21,0,19,0,1170,8,75,0,26,0
+1612,Age of Empires® III: Complete Collection,Age of Empires II HD: The African Kingdoms,3934,1561,154,5065,530,2142,547,0,0,5047,866
+1635,Death Rally,,204,8,0,4,0,26,1,24,0,174,4
+1637,Crysis 2 - Maximum Edition,Crysis 2 - Maximum Edition,4298,928,86,962,82,10370,1638,53,1,18723,2687
+1651,The Clockwork Man: The Hidden World,The Clockwork Man,10,5,1,6,1,18,2,5,2,16,2
+1658,Avadon: The Black Fortress,,194,24,2,22,2,22,1,29,0,130,2
+1660,The Binding of Isaac,,10501,120,61,204,118,145,70,28,5,251,94
+1671,Super Toy Cars,,80,54,1,42,1,34,1,1080,5,533,5
+1682,Realm of the Mad God,,10437,18659,5709,18460,5753,15388,5048,5426,1422,6074,1971
+1695,Disciples III - Resurrection,Disciples III - Renaissance Steam Special Edition,42,21,1,22,1,908,11,17,1,185,5
+1707,Revelations 2012,,39,562,0,392,0,391,1,826,0,338,0
+1717,Airline Tycoon 2,Airline Tycoon Deluxe,121,9,0,7,0,106,11,6,0,335,15
+1746,Titan Attacks!,,276,7,0,6,0,11,0,7,0,618,42
+1762,Fable - The Lost Chapters,,1503,6858,714,7328,745,2952,361,5032,441,78,7
+1773,Castle Crashers®,,10419,32409,8759,30839,8552,10867,4078,16021,4947,1465,511
+1775,Pickers,,27,5,0,5,0,10,0,11,0,157,0
+1784,Men of War: Condemned Heroes,Men of War: Red Tide,87,540,31,496,27,277,21,609,33,3195,58
+1804,Port Royale 3,Port Royale 2,296,193,13,170,11,7,2,420,11,171,12
+1830,Dungeons & Dragons Online®,Dungeons and Dragons: Daggerdale,895,38170,814,40112,830,32021,739,6067,177,19370,562
+1849,Ys: The Oath in Felghana,,115,87,7,77,6,61,4,64,1,44,1
+1863,Bumbledore,,14,1,0,1,0,150,1,1,0,26,0
+1878,Omerta - City of Gangsters,,438,38,0,35,0,646,25,43,0,364,9
+1894,Resident Evil: Operation Raccoon City,Resident Evil™ 5/ Biohazard 5®,249,4940,30,10235,69,10788,133,0,0,4965,75
+1895,Street Fighter X Tekken,Street Fighter® IV,303,1075,40,1175,44,618,21,1173,23,2360,67
+1900,Hero Academy,,881,16,0,34,1,27,2,0,0,2018,7
+1923,Spirits,,159,20,0,12,0,24,0,15,0,10,0
+1936,Check vs Mate,,1,1,0,1,0,4,0,16,0,323,0
+1947,DARK SOULS™: Prepare To Die™ Edition,DARK SOULS™ II: Scholar of the First Sin,6275,726,183,1346,303,2166,854,0,0,4349,1122
+1949,RaceRoom Racing Experience,,1752,5101,557,4327,507,19079,1038,700,63,784,210
+1951,Thief™ Gold,,903,153,16,158,15,84,16,28,0,850,82
+1955,Dead Hungry Diner,,79,8,0,9,0,0,0,50,0,240,1
+1959,Test Drive: Ferrari Racing Legends,Test Drive Unlimited 2,43,93,0,89,0,125,1,167,0,442,7
+1964,Sugar Cube: Bittersweet Factory,,115,0,0,1,0,17,0,3,0,54,0
+1979,New Star Soccer 5,,46,17,0,18,0,10,1,52,0,154,0
+1989,South Park™: The Stick of Truth™,,3736,8,0,8,0,147,14,2,0,252,19
+2015,Space Rangers HD: A War Apart,,62,2254,18,2004,17,167,2,2160,3,634,8
+2017,The Basement Collection,,1240,51,2,46,1,4,0,81,2,989,143
+2026,Ragnarok Online,Ragnarok Online 2,398,4660,153,3825,128,4821,131,5181,132,240,20
+2074,Nethergate: Resurrection,,42,20,0,19,0,43,3,51,0,94,2
+2108,Beyond Divinity,,49,52,6,57,6,195,1,87,8,3261,25
+2124,DmC: Devil May Cry,,1350,444,86,358,73,124,21,297,31,147,23
+2127,RPG Maker VX Ace,RPG Maker XP,1141,49,18,53,18,5,0,130,40,229,18
+2210,Contrast,,270,84,1,88,1,239,9,15,0,76,3
+2216,The Game of Life,THE GAME OF LIFE - The Official 2016 Edition,35,12,0,13,0,8,0,0,0,1259,1
+2228,Brothers - A Tale of Two Sons,,1369,2411,214,2530,243,1524,253,50,2,298,12
+2252,LOST PLANET® 3,Lost Planet™: Extreme Condition,419,473,1,713,3,22375,285,31,0,880,13
+2256,Nancy Drew®: Ghost of Thornton Hall,Nancy Drew®: Danger by Design,7,5,0,5,0,22,0,5,0,23,0
+2257,Age of Wonders III,Age of Wonders,615,275,29,271,29,774,4,2246,150,691,77
+2266,Kinetic Void,,394,7735,266,6641,251,25,2,40324,389,271,9
+2269,Sang-Froid - Tales of Werewolves,,387,107,3,116,5,746,40,186,2,32,0
+2278,"10,000,000",,392,10,0,10,0,10,0,27,0,905,8
+2283,March of the Eagles,,80,459,17,440,17,570,17,529,14,285,11
+2294,Baldur's Gate: Enhanced Edition,Baldur's Gate II: Enhanced Edition,668,2470,206,2220,202,2383,193,802,58,748,56
+2315,DLC Quest,,2413,53,4,54,4,89,11,211,2,8207,598
+2328,La-Mulana,,308,77,2,83,1,121,3,59,0,39,0
+2329,DIVO,,6,2,0,3,0,19,0,10,0,107,1
+2343,Deadfall Adventures,,122,1454,18,923,12,3702,12,585,6,266,0
+2346,Bad Hotel,,147,1,0,1,0,4,0,4,0,54,2
+2348,Leisure Suit Larry in the Land of the Lounge Lizards: Reloaded,,89,12,0,36,0,4,0,0,0,109,0
+2364,Thunder Wolves,,94,60,0,46,0,2,0,263,0,241,1
+2365,Defense Technica,,43,24,0,23,0,51,1,30,0,316,5
+2373,Murdered: Soul Suspect,,763,259,16,273,17,29,2,121,1,587,54
+2378,Tomb Raider - The Final Hours Digital Book,Tomb Raider: Legend,41,34,0,22,0,234,0,52,0,586,3
+2411,Poker Night 2,,4486,9,2,5,0,3,0,9,1,15759,1669
+2440,Dungeon Defenders II,,4987,20310,3349,20443,3467,40670,4599,309,26,4036,850
+2441,Horizon,,66,4986,35,5226,37,902,18,10563,45,1038,19
+2446,DARK SOULS™ II,DARK SOULS™ II: Scholar of the First Sin,2178,4881,623,4828,617,17796,1688,411,35,27247,1812
+2448,PAC-MAN MUSEUM™,PAC-MAN™ Championship Edition DX+,20,11,0,60,0,1,0,0,0,96,0
+2452,Blood Bowl 2,Blood Bowl® Legendary Edition,294,104,9,99,9,99,6,49,3,4227,87
+2466,Battle Worlds: Kronos,,23,60,0,64,0,255,0,185,0,974,2
+2473,Intake,,78,28,0,28,0,84,0,36,0,168,2
+2482,The Apogee Throwback Pack,,123,28,0,25,0,218,4,699,2,105,3
+2500,Might & Magic X - Legacy,,130,5506,101,5518,99,84,7,19933,123,227,19
+2502,Skyward Collapse,,205,17,0,14,0,70,1,27,0,173,3
+2503,Bionic Dues,,488,357,18,449,25,834,32,607,7,55,7
+2507,Hammerwatch,,2061,1259,86,1220,88,1797,298,20,0,309,27
+2522,Bleed,,434,560,33,542,33,1769,80,21,0,593,27
+2541,Sherlock Holmes: Crimes and Punishments,Sherlock Holmes - Nemesis,125,42,2,81,4,84,4,7,0,124,7
+2550,Actual Multiple Monitors,,1,13,0,13,0,8,0,54,0,61,0
+2551,Guncraft,,701,9851,192,7302,141,123,1,17692,249,15689,372
+2565,Saints Row IV: Inauguration Station,Saints Row 2,666,1451,46,8838,157,2522,68,0,0,878,29
+2568,Injustice: Gods Among Us Ultimate Edition,,2116,349,36,339,33,217,33,167,4,5385,681
+2577,Banished,,3589,40,7,49,12,73,23,13,1,93,6
+2584,Urban Chaos,,10,7,0,7,0,159,0,9,0,115,1
+2644,Trials Fusion™,,651,597,17,439,14,53,3,8674,229,1006,41
+2647,Flashback,,18,514,0,499,0,4,0,1932,0,401,0
+2650,Spacebase DF-9,,460,2,0,3,0,64,6,2,0,241,17
+2655,Perfection.,,34,10,0,11,0,155,1,16,0,46,0
+2674,InFlux,,104,2,0,2,0,157,3,2,0,74,0
+2695,Knytt Underground,,101,5,0,4,0,10,0,12,0,63,3
+2708,Depth Hunter 2: Deep Dive,,163,1,0,2,0,7,0,0,0,69,0
+2709,Megabyte Punch,,175,1329,22,1446,26,340,4,44,0,275,9
+2712,Kingdoms Rise,,254,25,0,28,0,10,0,0,0,563,3
+2728,The Castle Doctrine,,68,24,0,26,0,37,0,56,0,580,0
+2734,Scribblenauts Unmasked: A DC Comics Adventure,,782,496,21,410,18,179,15,281,12,1948,94
+2755,UnderRail,,97,310,25,334,24,63,7,400,4,154,1
+2763,Starlight Inception™,,13,928,1,949,2,41,0,4400,3,850,2
+2767,The Binding of Isaac: Rebirth,,5330,261,23,283,27,440,215,296,2,1027,161
+2772,The Legend of Heroes: Trails in the Sky,The Legend of Heroes: Trails in the Sky SC,227,1085,54,1200,56,266,18,5671,57,255,3
+2787,7 Days to Die,,4552,1297,200,1476,248,1886,335,12044,1668,2981,411
+2804,Oniken: Unstoppable Edition,,120,31,0,30,0,71,0,77,0,58,0
+2825,Rust,,15528,6031,2446,6061,2484,23377,9622,1004,171,2775,1112
+2836,Vox,,75,153,0,143,0,58,0,0,0,840,3
+2845,The Cat Lady,,166,20,1,19,1,242,7,0,0,134,12
+2852,Fester Mudd: Curse of the Gold - Episode 1,,5,24,0,18,0,39,0,119,0,85,0
+2858,CastleMiner Z,,857,67,0,73,0,3916,54,3469,104,359,8
+2869,theHunter Classic,,4801,44027,4605,41270,4465,48041,4702,15803,1873,2060,199
+2884,World War III: Black Gold,World War II: Panzer Claws,44,45,0,43,0,48,0,121,0,4637,11
+2904,Abyss Odyssey,,354,30583,330,29672,327,560,16,49277,354,203,31
+2917,Cities: Skylines,,4589,3418,1118,3404,1111,309,113,17289,2941,1008,215
+2950,Infinity Wars: Animated Trading Card Game,,1170,17865,694,14453,593,1291,116,43427,1108,5329,199
+2951,Bloody Trapland,,996,17173,647,16621,650,6896,322,772,14,17287,604
+2970,Tank Operations: European Campaign,,13,177,0,165,0,236,0,67,0,4006,4
+2971,The Vanishing of Ethan Carter,,385,388,38,737,54,71,8,95,1,289,17
+2977,Citizens of Earth,,100,4,0,25,0,43,0,0,0,1113,2
+2993,Zigfrak,,68,16,0,17,0,18,0,0,0,117,0
+2995,Particulars,,88,2,0,1,0,9,0,26,0,25,1
+3016,YOU DON'T KNOW JACK Vol. 2,YOU DON’T KNOW JACK®,21,7,2,9,2,39,3,10,2,244,10
+3023,Agarest: Generations of War Zero,Agarest: Generations of War,93,221,19,198,17,28,3,1787,37,200,9
+3047,Killer is Dead - Nightmare Edition,,399,29,0,16,0,35,0,8,0,785,34
+3076,Jets'n'Guns Gold,,101,3,0,4,0,17,0,91,0,123,4
+3081,Dead Man's Draw,,29,10,0,10,0,11,0,19,0,33,0
+3104,Pixel Boy and the Ever Expanding Dungeon,,82,12,0,22,0,19,0,0,0,228,6
+3127,CDF Ghostship,,2,49,1,48,1,28,1,63,0,100,1
+3128,Unearthed: Trail of Ibn Battuta - Episode 1 - Gold Edition,,48,4,0,5,0,1246,34,28,0,223,0
+3136,Zombie Grinder,,25,561,0,709,0,3,0,12500,8,33757,22
+3147,Mr. Bree+,,45,7,0,6,0,80,1,8,0,99,2
+3156,Jacob Jones and the Bigfoot Mystery : Episode 1,,3,2,0,2,0,74,0,3,0,44,0
+3162,Platformines,,159,26,0,21,0,2,0,31,0,2515,31
+3173,Viscera Cleanup Detail: Santa's Rampage,Viscera Cleanup Detail,1947,97,36,97,37,39,7,225,99,209,25
+3176,Gomo,,89,13,0,12,0,8,0,7,0,23,1
+3181,Dead Rising 3 Apocalypse Edition,Dead Rising 2: Off the Record,981,8888,413,9559,439,9281,409,1066,30,18071,665
+3182,The Red Solstice,,183,8721,109,5506,86,185,10,7414,32,1232,27
+3208,Astral Terra,,6,18329,5,17386,5,52,0,45723,6,1051,1
+3209,One Way Heroics,,678,98,7,172,15,124,8,94,0,1368,40
+3211,Procyon,,31,54,1,46,1,25,1,22,0,288,1
+3248,Antisquad,,80,49,0,40,0,527,2,56,0,934,0
+3254,Krautscape,,32,61,0,72,0,31,0,0,0,150,0
+3266,EVGA Precision XOC,,812,6,0,8,0,15,0,2,0,280,1
+3269,Malevolence: The Sword of Ahkranox,,5,12,0,14,0,9,0,0,0,36,0
+3277,Hero Siege,,2135,7115,777,8316,900,3299,552,1104,33,4080,246
+3278,Aces Wild: Manic Brawling Action!,,89,200,0,36,0,91,2,598,0,957,1
+3281,liteCam Game: 100 FPS Game Capture,,65,19,0,23,0,4,0,0,0,236,2
+3283,Chronology,,40,3,0,2,0,13,0,0,0,25,0
+3296,A Mass of Dead,,2,7,0,7,0,3276,1,47,0,7434,0
+3303,DreadOut,,102,43,1,40,1,317,7,15,0,299,11
+3316,1HEART,,30,2,0,2,0,24,1,0,0,481,0
+3323,Cypress Inheritance: The Beginning,,1,3709,0,4179,0,46,0,31914,1,95,0
+3325,The Forest of Doom,,80,2,0,1,0,23,0,11,0,171,1
+3326,EPOCH,,10,17,0,21,0,2,0,423,0,7,0
+3329,Long Night,,4,109,0,119,0,95,0,620,0,246,0
+3333,Etherlords,,21,68,1,74,1,127,1,5,0,53,0
+3334,Etherlords II,,21,459,6,459,8,389,6,59,0,1380,1
+3351,10 Second Ninja,10 Second Ninja X,188,13,0,9,0,66,0,14,0,184,5
+3359,Dreamscape,,14,1,0,1,0,0,0,3,0,61,1
+3360,Aveyond 3-1: Lord of Twilight,,27,14,0,14,0,1,0,22,0,149,0
+3384,Descent,,38,327,1,213,1,645,6,231,0,53,0
+3392,Towtruck Simulator 2015,,42,37,4,26,2,97,9,29,2,291,9
+3395,Forestry 2017 - The Simulation,,1,5,0,6,0,205,1,8,0,158,0
+3397,Aviator - Bush Pilot,,18,4,0,5,0,73,0,6,0,92,0
+3407,RONIN,,179,4,0,4,0,19,0,57,0,730,10
+3420,868-HACK,,11,2,0,2,0,3,0,5,0,57,0
+3430,Costume Quest 2,Costume Quest,82,9,1,9,1,65,5,4,1,6513,30
+3432,Graviteam Tactics: Operation Star,,24,583,9,472,9,266,8,633,2,647,13
+3434,Sentinel 3: Homeworld,,12,46,0,58,1,62,2,1182,0,172,3
+3449,Riding Star - Horse Championship!,,2,2,0,3,0,5,0,2,0,37,0
+3471,Albedo: Eyes from Outer Space,,84,113,0,129,0,184,0,13,0,422,1
+3472,Tales From The Dragon Mountain: The Strix,,2,11,1,11,1,7,1,16,1,28,1
+3490,A Story About My Uncle,,932,51,2,32,2,1129,36,11,0,75,3
+3491,Spider: Rite of the Shrouded Moon,,9,139,1,149,2,14,0,800,2,61,0
+3495,JUDGEMENT SILVERSWORD - Resurrection -,,2,1,0,1,0,16,1,10,0,493,0
+3500,TinyKeep,,101,177,18,164,14,54,0,1413,26,53,2
+3521,3D ParticleGen Visual FX,,2,5,0,5,0,3,0,1,0,20,0
+3524,Soul Axiom,,38,866,5,786,4,2,0,3197,17,300,1
+3540,Crea,,115,1388,8,1114,4,541,3,944,1,921,1
+3578,Splatter - Zombie Apocalypse,,35,335,0,156,0,2867,2,34,0,1588,17
+3589,Future Perfect,,2,1135,0,1443,0,39,0,0,0,116,0
+3604,FaeVerse Alchemy,,101,14,1,18,1,6,0,89,0,27,0
+3613,House of the Dying Sun,,33,4,0,5,0,16,0,2,0,487,2
+3614,The Samaritan Paradox,,54,2,0,0,0,11,0,3,0,27,0
+3624,Litil Divil,,78,4,0,3,0,71,0,0,0,50,0
+3627,New York Bus Simulator,New York Mysteries: High Voltage,4,36,1,22,1,132,1,42,1,237,1
+3641,Unclaimed World,,13,40,1,31,1,140,3,141,0,622,3
+3643,BeamNG.drive,,775,9994,561,7834,500,1070,171,18204,613,896,141
+3658,Nightmares from the Deep 2: The Siren`s Call,Nightmares from the Deep 3: Davy Jones,78,26,4,23,3,30,2,0,0,834,4
+3661,Grim Legends: The Forsaken Bride,,93,10,3,7,3,17,0,5,1,120,6
+3663,Left in the Dark: No One on Board,,75,24,5,28,6,59,0,20,2,108,3
+3664,Purgatory: War of the Damned,,1,3,0,3,0,21,0,12,0,316,0
+3667,Project Root,,6,2,0,2,0,6,0,2,0,11,0
+3672,Between Me and The Night,,13,4,0,5,0,2,0,5,0,60,0
+3673,Robowars,,21,17,0,14,0,57,0,57,0,6,0
+3703,Pier Solar and the Great Architects,,20,1191,8,957,9,93,0,19463,20,166,0
+3707,Oknytt,,68,4,0,3,0,4,0,8,0,19,0
+3713,Black Mirror III,Black Mirror II,3,7,0,8,0,157,1,42,0,1046,1
+3725,Disney Planes,,14,2,1,2,1,16,1,2,1,128,1
+3748,8-Bit Commando,,45,260,0,408,0,1569,0,0,0,934,8
+3756,MechRunner,,4,17,0,12,0,175,0,402,0,60,0
+3767,Sharpe Investigations: Death on the Seine,,1,2,1,2,1,14,1,0,0,39,0
+3774,White Haven Mysteries,,2,2,1,5,1,19,2,1,0,37,1
+3783,A.I.M.2 Clan Wars,,7,113,0,189,0,2708,0,59,0,347,0
+3786,Perimeter: Emperor's Testament,,3,8,0,7,0,232,0,109,0,177,0
+3787,Dreamscapes: The Sandman - Premium Edition,,2,4,1,4,1,18,1,10,1,56,0
+3790,"Fairy Tale About Father Frost, Ivan and Nastya",Fairy Tale Mysteries 2: The Beanstalk,3,0,0,1,0,34,1,3,0,36,0
+3795,Planet Alcatraz,Planet Alcatraz 2,37,6,0,7,0,185,0,74,0,1933,1
+3797,RC Cars,,15,40,1,46,1,22,0,58,1,472,2
+3803,Marauder,,27,10,0,9,0,148,0,8,0,104,1
+3820,Life is Feudal: Your Own,Life is Feudal: Forest Village,797,9644,472,8029,422,458,49,14025,405,6781,208
+3829,QUALIA 3: Multi Agent,,6,2,0,2,0,17,0,14,0,61,0
+3838,Grey Goo,,492,1449,72,1475,75,597,51,1143,37,119,7
+3863,Lost Marbles,,29,3,0,6,0,46,0,10,0,17,0
+3877,Titanfall - The Final Hours,,25,413,0,333,0,126,0,664,1,7369,5
+3882,X-Plane 10 Global - 64 Bit,,92,432,15,362,10,2423,32,1127,23,1174,27
+3893,Realms of the Haunting,,85,22,0,24,0,30,0,2,0,251,0
+3907,Pajama Sam 2: Thunder and Lightning Aren't So Frightening,Pajama Sam 4: Life Is Rough When You Lose Your Stuff!,50,34,7,32,7,16,1,45,8,27,0
+3908,Pajama Sam 3: You Are What You Eat From Your Head To Your Feet,Pajama Sam 4: Life Is Rough When You Lose Your Stuff!,41,40,7,36,7,17,2,44,8,64,0
+3942,Road Not Taken,,66,51,0,55,0,0,0,313,1,247,0
+3962,Scooby Doo! & Looney Tunes Cartoon Universe: Adventure,,7,4,0,4,0,30,0,19,0,244,0
+3967,Freddi Fish 2: The Case of the Haunted Schoolhouse,Freddi Fish and The Case of the Missing Kelp Seeds,33,40,8,42,8,34,2,53,9,19,2
+3970,Freddi Fish 5: The Case of the Creature of Coral Cove,Freddi Fish and The Case of the Missing Kelp Seeds,9,28,3,30,3,16,2,42,4,15,1
+3992,Royal Quest,,420,17329,303,17648,309,17780,320,0,0,11050,276
+3995,Defense Zone 2,Defense Zone,4,5,0,6,0,48,1,11,0,188,1
+3996,Hive Jump,,2,6233,2,5372,2,4576,2,391,0,1689,0
+3998,Darkwind: War on Wheels,,277,2540,59,1309,36,1414,11,242,0,1320,17
+4007,Swipecart,,224,2,0,3,0,26,0,6,0,44,0
+4012,MIND: Path to Thalamus Enhanced Edition,,140,50,0,47,0,39,0,44,0,307,5
+4021,GemCraft - Chasing Shadows,,213,27,0,30,0,18,1,204,0,46,1
+4023,Coldfire Keep,,9,2,0,2,0,73,0,1,0,185,2
+4034,Lucius II,,123,6,0,3,0,1731,22,14,0,1040,11
+4038,Ascendant,,80,344,18,93,1,533,10,151,0,113,3
+4040,Renowned Explorers: International Society,,243,42,2,68,3,126,8,4,0,243,4
+4044,Navpoint,,10,0,0,0,0,201,0,0,0,97,0
+4053,Pro Wrestling X,,9,5,0,5,0,15,0,141,0,1141,0
+4086,Knightmare Tower,,40,0,0,0,0,2,0,0,0,103,1
+4095,Millennium 3 - Cry Wolf,,14,35,6,26,5,29,1,33,4,106,3
+4105,Cosplay Maker,,1,10,0,11,0,6,0,10,0,276,0
+4109,Vault Cracker,,2,5,1,5,1,18,1,24,0,40,1
+4141,Planetoid Pioneers,,2,65,0,52,0,6,0,125,0,236,0
+4180,White Night,,10,9,0,9,0,19,0,19,0,143,3
+4217,Storm over the Pacific,,2,368,1,379,1,473,1,1377,1,1473,1
+4230,Dangerous,,2,11,1,9,1,154,1,10,0,990,0
+4241,BLOCKADE 3D,,3361,45466,3335,46422,3339,28693,2605,817,172,12032,1729
+4248,TRISTOY,,38,684,0,609,0,82,0,1109,0,3569,2
+4279,Kick-Ass 2,Kick Ass Commandos,27,8,0,8,0,153,0,10,0,16007,3
+4316,AutoTileGen,,2,6,0,6,0,7,0,0,0,31,0
+4318,Project AURA,,33,27,1,32,1,118,4,107,0,47,0
+4338,Overlord: Fellowship of Evil,,20,1741,2,1566,2,138,0,5779,4,1988,5
+4351,Borealis,,195,30,0,41,0,7,0,3,0,20,0
+4361,Run For Rum,,1,0,0,0,0,327,0,0,0,15,0
+4373,Savage Lands,,765,2664,79,2328,74,1733,113,198,0,1680,82
+4375,Wildlife Park 2 - Farm World,Wildlife Park 3,10,13,3,14,3,40,1,14,3,484,5
+4380,Gold Rush! Classic,,92,7,0,8,0,14,0,28,0,69,0
+4386,Total Pro Golf 3,,5,22,0,54,0,40,0,0,0,988,0
+4389,Airship Dragoon,,23,12,0,13,0,3,0,35,0,1551,0
+4392,War in a Box: Paper Tanks,,27,20,0,4,0,23,0,58,0,389,1
+4430,Super Panda Adventures,,65,5,0,4,0,20,0,38,0,701,3
+4446,Black Ice,,29,39904,28,38144,27,856,4,35898,27,17189,14
+4476,Mega Coin Squad,,17,65,0,120,0,25,0,0,0,212,0
+4485,FINAL FANTASY IV,FINAL FANTASY VII,122,35,3,27,3,39,1,41,3,720,33
+4487,Agarest: Generations of War 2,Agarest: Generations of War,51,14,0,11,0,4,0,53,1,4226,18
+4533,Double Dragon Trilogy,Double Dragon: Neon,49,22,0,20,0,30,0,68,0,1129,2
+4550,Rampage Knights,,219,298,4,361,5,1444,25,29,0,2857,27
+4552,Star Saviors,,266,318,36,216,28,33,11,39,0,2507,31
+4566,Direct Hit: Missile War,,4,5,0,2,0,133,1,10,0,1068,1
+4591,Ford Racing 3,,100,187,1,318,4,106,1,0,0,1084,23
+4597,Spellcrafter,,1,11,0,2,0,320,0,3,0,158,0
+4610,Disney Alice in Wonderland,,12,5,0,6,0,25,0,9,0,88,0
+4638,Kings of Kung Fu,,30,14,0,14,0,9,0,41,0,277,3
+4646,Republique,,26,12,0,13,0,120,0,37,0,395,1
+4649,Solstice,,17,22,0,20,0,101,0,6,0,201,0
+4652,Defenders of Time,,11,14,0,33,0,55,0,0,0,561,0
+4673,KEL Reaper of Entropy,,7,0,0,0,0,69,2,12,0,146,0
+4677,AXYOS,,157,3461,13,2736,9,312,1,26,0,2743,5
+4681,Supreme: Pizza Empire,,13,30,0,34,0,54,1,276,0,742,1
+4684,Disney Fairies: Tinker Bell's Adventure,,3,4,0,4,0,3,0,7,0,29,0
+4687,Burnstar,,23,47,0,45,0,4041,1,92,0,118,0
+4697,StarCrawlers,,12,10,0,10,0,31,0,11,0,544,0
+4716,Five Nights at Freddy's,Five Nights at Freddy's 2,2512,226,132,178,86,58,35,107,52,282,140
+4748,Questerium: Sinister Trinity HD Collector's Edition,,5,2,1,1,0,13,2,3,0,32,0
+4758,IGT Slots Paradise Garden,,4,8,0,8,0,8,0,366,0,178,1
+4759,One Day For Ched,,8,1,0,1,0,4,0,17,0,1162,0
+4765,Cho Dengeki Stryker All Ages Version,,12,6,0,5,0,1,0,12,0,283,1
+4781,The Flying Dutchman,,2,4,0,4,0,11,0,7,0,16,0
+4785,Icewind Dale: Enhanced Edition,,66,127,4,113,4,514,14,69,1,300,6
+4790,Schein,,66,8,0,6,0,125,1,1,0,83,1
+4794,Hardland,,16,53,0,41,0,46,0,170,0,63,1
+4806,DYNASTY WARRIORS® 8 Empires,,50,22,1,31,1,466,7,32,0,153,3
+4812,BLACKHOLE,,13,455,0,450,0,799,1,74,0,3509,5
+4829,Jane Angel: Templar Mystery,,1,1,0,1,0,169,0,5,0,64,0
+4832,TERA,,6566,28206,4712,27924,4672,31321,5508,0,0,17460,3397
+4851,Football Club Simulator - FCS 18,,1,83,0,81,0,33,0,838,1,200,0
+4853,Verde Station,,10,648,1,506,0,23,0,2629,2,214,0
+4870,To Be or Not To Be,,13,15,0,15,0,28,0,28,0,945,1
+4906,Defenders of the Last Colony,,1,15,0,12,0,43,0,5,0,474,0
+4927,Whisper of a Rose,,48,3,0,3,0,12,0,7,0,54,2
+4943,Anna's Quest,,28,4,0,3,0,29,0,4,0,88,2
+4950,A Bird Story,,263,35,0,30,0,37,0,15,0,127,0
+4963,Sublevel Zero Redux,,27,82,0,68,0,31,1,126,0,394,3
+4970,Journey of the King,,3,15,0,14,0,215,0,3,0,108,0
+4980,Logistics Company,,1,2,0,2,0,202,0,5,0,661,0
+4998,Rugby Union Team Manager 2015,,4,39,1,38,0,24,0,96,1,119,1
+5000,Space Legends: At the Edge of the Universe,,1,5,1,4,1,8,1,17,0,26,0
+5002,B-17 Flying Fortress: The Mighty 8th,,11,16,0,27,0,47,0,90,0,342,0
+5010,Devil May Cry® 4 Special Edition,Devil May Cry® 3 Special Edition,215,439,24,364,21,109,6,100,0,323,18
+5011,Gems of War - Puzzle RPG,,186,359,13,332,13,265,16,1186,17,208,6
+5018,Stealth Inc 2: A Game of Clones,,751,22,0,20,0,18,0,28,0,284,4
+5020,Sonic Lost World,,131,390,48,370,45,476,30,128,15,245,38
+5021,JumpJet Rex,,57,393,0,407,1,548,3,48,0,140,0
+5027,Eradicator,,7,45,0,40,0,299,1,75,0,3772,2
+5066,Tales from the Borderlands,,1685,2681,288,2256,233,459,43,3535,261,5892,585
+5067,Game of Thrones - A Telltale Games Series,Game of Thrones,1221,956,148,1254,186,135,18,788,83,1367,178
+5075,Miko Gakkou: Second Year,Miko Gakkou Monogatari: Kaede Episode,2,0,0,0,0,2,0,2,0,27,1
+5079,Luna: Shattered Hearts: Episode 1,,31,2,0,2,0,108,0,11,0,192,0
+5080,bit Dungeon II,bit Dungeon+,275,28,1,34,1,74,4,4,0,4444,45
+5083,Everlasting Summer,,499,50,7,49,7,115,13,4,0,34,1
+5096,Supreme League of Patriots,Supreme League of Patriots - Episode 3: Ice Cold in Ellis,40,6,0,6,0,55,0,6,0,1552,4
+5104,Axiom Verge,,126,39,1,40,1,117,4,32,0,328,6
+5108,PixelJunk™ Shooter Ultimate,PixelJunk™ Shooter,5,12,0,20,0,17,0,28,0,1376,1
+5113,Girlfriend Rescue,,13,99,5,90,5,24,0,38,1,40,0
+5114,Moonchild,,9,1,0,1,0,7,0,2,0,42,0
+5149,Isbarah,,3,1,0,1,0,2,0,15,0,125,0
+5156,Towers of Altrac - Epic Defense Battles,,20,33,0,26,0,21,0,556,0,80,0
+5157,Dark Gates,,15,7,0,6,0,5,0,46,0,58,0
+5164,Braveland Wizard,,18,9,0,6,0,245,2,3,0,52,2
+5201,Dwarf Tower,,33,5,0,4,0,13,0,12,0,52,0
+5226,Goats on a Bridge,,78,36,0,39,0,7,0,115,0,344,1
+5243,Shardlight,,7,5,0,4,0,4,0,3,0,160,0
+5244,Virtual Pool 4,,8,13,0,13,0,8,0,65,0,174,1
+5280,Dream Tale,,1,1,0,1,0,1,0,1,0,17,0
+5293,Nameless ~The one thing you must recall~,,5,9,1,9,1,3,1,7,0,113,2
+5296,ClusterPuck 99,,6,55,0,51,0,14,0,34,0,313,0
+5308,Ratz Instagib,,480,33,1,30,1,1005,9,24,1,132,3
+5310,Just Get Through,,53,35,0,35,0,36,0,30,0,4066,31
+5311,Disney's Chicken Little: Ace in Action,Disney's Chicken Little,1,2,1,2,1,1790,1,3,1,96,1
+5318,Trouble In The Manor,,39,4,0,6,0,9,0,15,0,117,0
+5327,Demise of Nations,,55,1594,12,1548,12,268,4,1653,10,3389,14
+5342,ZOMBI,,117,1745,13,1162,9,3014,30,290,0,1331,9
+5361,VEGA Conflict,,212,12368,132,12057,132,28207,174,6,0,5705,98
+5393,Quintet,,272,2328,47,1891,36,27514,233,1171,4,1373,47
+5408,Armed with Wings: Rearmed,,30,6,0,7,0,19,0,6,0,831,1
+5410,Ninja Guy,,15,1,0,0,0,108,1,6,0,327,0
+5434,Hotline Miami 2: Wrong Number Digital Comic,Hotline Miami,373,19,0,9,0,40,0,32,0,3807,95
+5439,Countless Rooms of Death,,12,8,0,10,0,11,0,74,0,196,0
+5442,Fallen Temple,,1,2,0,1,0,330,0,8,0,67,0
+5444,Camera Obscura,,370,16,0,13,0,38,3,7,0,11,0
+5446,Stardust Vanguards,,48,29,0,27,0,30,0,85,0,2584,6
+5456,Among Ripples,,838,92,11,81,11,2005,123,0,0,619,25
+5461,Keep Talking and Nobody Explodes,,1027,15337,529,13073,484,7875,278,1186,9,1710,67
+5472,Sym,,7,4,0,4,0,17,0,9,0,257,1
+5478,SCHAR: Blue Shield Alliance,,34,93,0,89,0,25,0,308,0,930,0
+5479,Nevermind,,12,55,0,53,0,58,0,130,0,79,0
+5551,World of Cinema - Movie Tycoon,,1,9,0,4,0,770,0,1,0,236,0
+5552,Valiant,,5,7,0,10,0,0,0,0,0,93,1
+5595,The Grave Digger,,4,6,0,7,0,2119,4,3,0,209,0
+5608,RIDE,,67,91,1,95,1,178,2,294,8,735,13
+5613,Shantae and the Pirate's Curse,,150,3,0,4,0,97,9,2,0,83,5
+5641,Musclecar Online,,2,110,0,78,0,15,0,174,0,953,0
+5659,Chip's Challenge 1,,60,0,0,0,0,3,0,0,0,31,0
+5675,A Quiver of Crows,,1,25,0,23,0,42,0,2,0,5136,0
+5695,Soda Drinker Pro,,7,133,0,141,0,3,0,5,0,605,0
+5698,Street Arena,,2,2,0,1,0,84,0,11,0,4510,1
+5703,Bloodbath Kavkaz,,92,606,0,541,0,164,1,0,0,797,5
+5711,Chip's Challenge 2,,26,0,0,0,0,2,0,0,0,86,0
+5719,Bierzerkers,,207,0,0,0,0,4,0,4,0,222,1
+5727,The Asskickers-Steam Edition,,14,34,0,18,0,24,0,19,0,24,0
+5735,UFHO2,,1,120,0,116,0,11,0,724,0,188,0
+5742,Hyperspace Pinball,,20,1,0,1,0,9,0,3,0,127,0
+5744,Fruits Inc. Deluxe Pack,,1,0,0,0,0,258,0,10,0,61,0
+5833,Killing Floor: Uncovered,Killing Floor,276,2004,17,4502,49,601,3,0,0,17974,178
+5840,Invisible Apartment,,143,21,1,20,0,114,5,1,0,145,1
+5864,King of Dragon Pass,,24,3,0,4,0,100,0,5,0,293,0
+5868,Reflections,,6,326,0,280,0,18,0,2755,1,246,0
+5885,An Octave Higher,,11,14,0,12,0,14,0,2,0,13,0
+5891,Ghost Encounters: Deadwood - Collector's Edition,,10,6,1,7,1,12,1,12,1,160,1
+5903,Stephen's Sausage Roll,,3,10,0,10,0,8,0,3,0,178,0
+5911,The Deadly Tower of Monsters,,26,31,0,32,0,79,0,308,0,71,0
+5942,STATIC: Investigator Training,,1,0,0,0,0,4,0,0,0,5,0
+5974,Reign of Bullets,,5,17,0,18,0,4,0,57,0,318,0
+5983,Leo’s Fortune - HD Edition,,7,6,0,4,0,12,0,22,0,16,0
+6010,METAL SLUG DEFENSE,METAL SLUG X,431,11,1,9,0,3862,109,11,0,1674,28
+6012,Soccer Manager 2015,Soccer Manager 2016,269,167,20,166,20,57,5,267,33,417,32
+6027,Spooky's Jump Scare Mansion,,1543,254,30,231,29,1392,156,2,0,131,11
+6028,Band of Drones,,1,0,0,1,0,202,0,3,0,128,0
+6032,Choice of the Petal Throne,,4,13,4,13,4,23,2,19,4,265,2
+6040,Big Action Mega Fight!,,18,34,0,39,0,25,0,95,0,350,0
+6041,500 Years Act 1,,26,2,0,2,0,92,0,9,0,21,0
+6043,Red Lake,,2,2,0,2,0,57,0,6,0,21,0
+6056,Unium,,68,48,2,46,2,13,1,183,1,616,3
+6058,Home Improvisation: Furniture Sandbox,,33,426,3,308,1,1156,1,132,0,981,7
+6064,Defend Your Life: TD,,142,30,1,28,1,50,1,34,0,378,6
+6066,Zombie Camp: Last Survivor,Zombie Camp,4,20,0,19,0,8719,1,37,0,3459,0
+6072,Telepath Tactics,,3,7,0,6,0,297,3,35,0,92,0
+6079,Bio Menace,,16,23,0,245,1,7,0,0,0,775,2
+6081,Math Rescue,,20,1,0,1,0,64,1,4,1,4,0
+6082,Monster Bash,,11,1,0,2,1,10,1,1,0,63,0
+6083,Mystic Towers,,7,0,0,0,0,53,1,0,0,12,1
+6084,Paganitzu,,8,1,0,4,1,2,0,4,0,31,0
+6091,Major Stryker,,9,2,0,2,0,18,1,2,0,103,0
+6095,Word Rescue,,10,10,2,3,2,13,1,24,2,67,0
+6110,Gryphon Knight Epic,,16,1,0,0,0,3,0,0,0,110,1
+6119,The Music Machine,,37,11,0,8,0,72,0,7,0,302,10
+6129,City of Fools,,21,8,0,5,0,15,0,33,0,25,0
+6163,How To Survive: Third Person Standalone,,144,1522,25,1407,22,478,0,7271,76,1571,14
+6184,Ultimate Tic-Tac-Toe,,527,52,3,50,1,1518,23,58,0,943,16
+6195,COAST GUARD,,13,5,0,3,0,14,0,14,0,100,0
+6225,Chronostorm: Siberian Border,,12,5,0,4,0,225,0,13,0,34,0
+6230,Mysteries & Nightmares: Morgiana,,2,2,1,2,1,7,2,2,0,27,2
+6232,Siralim,,47,243,1,247,1,13,0,1782,8,12,1
+6234,Ashes of Immortality II,Ashes of Immortality,10,0,0,0,0,11,0,2,0,333,1
+6246,Mortal Kombat: Legacy II,Mortal Kombat Komplete Edition,27,114,6,253,7,16,6,0,0,3715,15
+6255,High On Racing,,92,3,0,4,0,50,0,3,0,55,0
+6256,Software Inc.,,145,138,2,145,3,27,1,386,4,494,13
+6267,Atlantis 2: Beyond Atlantis,,1,1,0,3,0,98,0,6,0,77,0
+6270,Let's Explore the Airport (Junior Field Trips),Let's Explore the Farm (Junior Field Trips),3,20,0,21,0,3,0,53,0,62,0
+6295,Tea Party Simulator 2015™,,182,1,0,1,0,20,0,1,0,99,3
+6303,Solar Shifter EX,,23,3,0,1,0,16,0,42,0,319,0
+6315,XIIZEAL,,2,6,0,6,0,6,0,20,0,34,0
+6320,The Sheltered,,4,2,0,2,0,6,0,34,0,500,0
+6321,CINEVEO - VR Cinema,,12,8,0,6,0,8,0,31,0,69,0
+6322,Downfall,,10,18,0,14,0,34,0,3,0,608,4
+6325,Red Goblin: Cursed Forest,,11,10,0,10,0,1,0,24,0,108,3
+6329,Luminoso,,5,1,0,1,0,138,0,0,0,17,0
+6335,Voyage to Farland,,9,8,0,9,0,2,0,20,0,28,1
+6354,Ogrest,,6,1,0,3,0,0,0,0,0,40,0
+6375,Tom Clancy’s The Division™,Tom Clancy's Rainbow Six® Vegas,1390,39601,1299,37654,1286,35032,1229,1176,75,7590,435
+6393,Rogue System,,3,4,0,2,0,1,0,18,0,822,1
+6394,Generic Space Shooter,,3,36,0,35,0,42,0,1,0,968,0
+6406,Carp Fishing Simulator,,5,5,0,3,0,15,0,7,0,374,0
+6410,Savage Resurrection,,145,320,0,325,0,5532,29,428,0,6567,14
+6417,Broken Bots,,13,57,0,63,0,12,0,29,0,2769,1
+6431,Fine Sweeper,,65,7,0,11,0,149,2,434,0,213,0
+6447,Poly Bridge,,416,1340,25,1518,36,12,0,5035,66,502,22
+6454,Controller Companion,,179,18,0,16,0,7,0,49,0,141,0
+6477,Rememoried,,11,155,0,130,0,28,0,73,0,1119,0
+6487,Chronoclysm,,2,22,0,19,0,267,0,25,0,287,0
+6496,President for a Day - Corruption,President for a Day - Floodings,6,0,0,0,0,130,0,1,0,107,0
+6516,Shoot 'Em Up Kit,,1,50,0,46,0,8,0,327,0,981,0
+6547,Dale Hardshovel HD,,17,1,0,1,0,126,0,5,0,22,0
+6548,Ruzh Delta Z,,27,0,0,0,0,14,1,0,0,17,0
+6550,Animal Gods,,3,2,0,2,0,197,0,0,0,52,0
+6554,8-Bit Adventures: The Forgotten Journey Remastered Edition,,43,5,0,5,0,9,0,12,0,30,6
+6561,Marble Mayhem: Fragile Ball,,184,20,5,25,6,15,5,0,0,58,4
+6569,Last Heroes,,6,1,0,1,0,10,0,2,0,61,0
+6572,Rugby Challenge 3,,2,16,1,33,1,10,1,0,0,273,1
+6606,Bounty Train,,18,7,0,6,0,86,0,9,0,72,0
+6616,Gunslugs,,18,9,0,10,0,6,0,48,0,336,0
+6619,Tree of Savior (English Ver.),,1653,4635,447,4629,455,3357,329,104,8,5147,495
+6621,DigiFish Aqua Real 2,,1,31,0,32,0,9,0,0,0,54,0
+6640,Floors of Discomfort,,1,3,0,3,0,42,0,7,0,383,0
+6641,Pulse,,1,9,0,9,0,23,0,36,0,145,0
+6649,Cash_Out,,5,2348,2,1968,0,3,0,38519,5,84,0
+6658,Grail to the Thief,,21,4,0,4,0,18,0,28,0,34,0
+6683,Fantastic Pinball Thrills,,2,61,0,61,0,19,0,126,0,152,0
+6689,Metrico+,,2,0,0,0,0,34,0,4,0,20,0
+6770,Apartment 666,,1,5,0,5,0,363,0,20,0,107,0
+6778,Island Defense,,29,17,0,15,0,100,1,18,0,176,0
+6784,Black Island,,1,2,0,29,0,16,0,0,0,92,0
+6787,SAGA,,37,8576,20,8022,20,12489,26,17331,28,3600,15
+6791,Otherland MMO,,9,8646,1,8867,1,7880,2,0,0,15299,4
+6797,World War II GI,World War II: Panzer Claws,1,77,0,31,0,576,0,13,0,9349,1
+6799,Big Thinkers 1st Grade,Big Thinkers Kindergarten,3,9,1,9,1,2,0,26,1,78,1
+6815,Biodrone Battle,,59,5,0,4,0,18,2,3,0,196,1
+6816,The Tower Of Elements,,88,6,0,6,0,947,34,22,0,125,3
+6825,Unfair Jousting Fair,,4,3,0,3,0,8,0,6,0,2981,0
+6831,Sakura Beach,,67,10,0,7,0,110,0,13,0,107,6
+6835,Fox & Flock,,13,0,0,0,0,8,0,0,0,19,0
+6836,FINAL FANTASY IX,FINAL FANTASY VII,135,223,16,166,6,408,15,67,2,1642,50
+6846,Rack N Ruin,,26,3,0,3,0,41,0,28,0,25,0
+6867,Sayonara Umihara Kawase,,8,8,0,6,0,0,0,25,0,10,0
+6869,Kagura Douchuuki,,2,1,0,0,0,36,0,2,0,61,2
+6887,Gravity Error,,2,3,0,3,0,25,0,2,0,260,0
+6890,Hush,,27,1,0,1,0,612,3,1,0,26,0
+6895,Celia's Quest,,11,202,10,177,10,5,0,2826,11,461,0
+6906,Fishing Planet,,1483,17586,831,16035,789,32601,1171,53,4,478,37
+6907,Killing Time at Lightspeed: Enhanced Edition,,3,8,0,8,0,154,2,38,0,205,0
+6910,Zombie Killtime,,18,147,0,376,5,203,12,0,0,6285,3
+6944,Trials on Tatooine,,64,118,0,106,0,117,2,174,0,1073,17
+6963,Super Dungeon Run,,6,1292,4,904,3,29,0,16028,5,336,1
+6968,Men With Beards,,1,16,0,39,0,5,0,0,0,92,0
+6972,Steve Chong Finds Out That Suicide is a Bad Idea,,1,0,0,6,0,0,0,0,0,464,0
+6973,Piercing Blow,,42,39620,38,40030,38,43152,38,0,0,17469,34
+6976,FINAL FANTASY VI,FINAL FANTASY VII,47,149,3,252,2,613,7,0,0,1284,15
+6978,HITMAN™,,6,218,0,164,0,8489,1,890,0,4053,5
+7008,RPG Maker 2000,RPG Maker XP,6,76,2,96,2,3,0,1071,4,69,1
+7020,Castles,,1,9,0,10,0,109,0,9,0,48,0
+7021,Sketch Tales,,3,101,0,101,0,247,0,177,0,494,0
+7042,Aviary Attorney,,23,0,0,0,0,1,0,4,0,127,0
+7054,Macabre,,23,0,0,0,0,15,0,9,0,53,0
+7061,Space - The Return Of The Pixxelfrazzer,,2,10,0,11,0,3,0,2,0,143,0
+7111,Vendetta - Curse of Raven's Cry,,3,117,0,126,0,11,0,1435,0,199,0
+7138,Dragonflight,,1,3,0,8,0,25,0,2,0,362,0
+7143,One Final Breath™,,29,16,0,80,0,45,0,0,0,157,0
+7144,Revolution : Virtual Playspace,,4,26,0,66,0,321,1,0,0,1201,0
+7161,500 MILES,,1,0,0,0,0,0,0,0,0,9,0
+7163,Professor Teaches® Access 2013 & 365,Professor Teaches® Excel 2013 & 365,1,0,0,0,0,2,0,2,0,97,0
+7168,Mold on Pizza 🍕,,3,2,0,5,0,19,0,10,0,48,0
+7178,Five Nights at Freddy's 4,Five Nights at Freddy's 2,513,116,41,81,17,129,30,12,0,224,90
+7182,Baseball Mogul 2015,Baseball Mogul Diamond,3,51,0,49,0,18,0,376,0,116,0
+7198,Link: The Unleashed Nexus,,3,1,0,1,0,30,0,7,0,151,0
+7204,Fracture the Flag,,6,56,0,50,0,5,0,630,1,37,0
+7245,Umbrella Corps™/Biohazard Umbrella Corps™,,9,5572,1,5191,1,21766,3,85,0,761,1
+7256,Circuit Breakers,,4,462,1,637,1,437,0,354,1,1462,0
+7262,The Musketeers: Victoria's Quest,,2,4,0,4,0,75,0,6,0,10,0
+7267,Stellar 2D,,220,0,0,0,0,4,0,2,0,1288,59
+7285,XenoBloom,,2,41,0,49,0,139,0,25,0,205,0
+7291,Beyond Flesh and Blood,,2,5578,1,5108,1,263,1,2881,0,1878,0
+7303,RFLEX,,16,8,0,7,0,10,0,5,0,98,1
+7307,Pumped BMX +,,16,7,0,8,0,7,0,29,0,67,1
+7317,Lucadian Chronicles,,1,27,0,47,0,14,0,0,0,89,0
+7327,Lost Lands: A Hidden Object Adventure,Lost Lands: The Four Horsemen,27,7,1,5,1,307,0,6,1,47,1
+7332,Sir! I'd Like To Report A Bug!,,11,21,0,22,0,89,1,59,0,552,7
+7338,World of Soccer online,,461,15491,278,16646,291,15782,283,0,0,9704,204
+7339,Hurtworld,,863,4209,136,3329,109,2708,151,138,1,4324,220
+7340,Ice Lakes,,6,109,1,105,0,27,0,866,1,350,0
+7348,Auto Dealership Tycoon,,10,8,0,6,0,46,1,10,0,320,2
+7350,Get Over Here,,21,0,0,0,0,1256,19,10,0,15,0
+7352,Pretty Girls Mahjong Solitaire,,27,3,0,3,0,0,0,5,0,18,3
+7379,Office Battle,,73,2,0,2,0,2,0,3,0,378,0
+7387,Dark Storm: VR Missions,,10,10478,10,9551,10,1082,0,8688,3,3511,0
+7394,Doors,,18,18,0,14,0,3,0,20,0,459,1
+7396,Freedom Cry,,11,0,0,0,0,29,0,1,0,540,0
+7401,Inventioneers,,1,2,0,3,0,47,0,29,0,63,0
+7427,Tahira: Echoes of the Astral Empire,,7,6,0,6,0,119,3,14,0,70,0
+7428,Sol Trader,,2,10277,2,10997,2,5,0,49529,2,38,0
+7434,Over The Hills And Far Away,,8,3,0,4,0,2,0,2,0,91,0
+7435,Gridworld,,45,4,0,3,0,15,0,16,0,161,0
+7442,MachineCraft,,289,105,6,69,3,171,3,10,0,1354,34
+7449,Troubles Land,,1,1,0,1,0,900,1,1,0,17,0
+7453,Little Big Adventure - Enhanced Edition,Little Big Adventure 2,3,11,0,7,0,28,0,35,0,1686,0
+7459,Lost Legends: The Weeping Woman Collector's Edition,,3,5,2,4,1,12,2,7,0,96,1
+7466,Run Run And Die,,1,0,0,0,0,245,0,0,0,5,0
+7468,Hyperspace Invaders II: Pixel Edition,,53,6,0,8,0,6,0,14,0,676,9
+7470,Romance of the Three Kingdoms Maker / 三国志ツクール,Romance of the Three Kingdoms XIII,7,38,0,46,0,195,0,614,0,54,0
+7484,Highschool Romance,,51,7,0,5,0,6,0,0,0,76,2
+7497,Shadow Heroes: Vengeance In Flames,,1,2527,1,2638,1,623,1,38336,1,155,0
+7498,Ace Of Words,,153,1,0,0,0,0,0,3,0,457,1
+7499,Timberman,,536,6,0,9,0,7,0,12,0,1158,12
+7524,Hyspherical 2,,13,0,0,0,0,70,0,2,0,129,0
+7539,Blowy Fish,,25,7,0,7,0,16,0,24,0,105,0
+7540,Atari Vault,,18,13,0,25,0,2,0,0,0,380,0
+7559,Reverse Crawl,,33,17,0,19,0,170,3,8,0,96,1
+7560,Bleeding Blocks,,3,0,0,0,0,1181,1,6,0,514,1
+7567,Budget Cuts,,1,16,0,14,0,1,0,29,0,431,0
+7568,MODO indie 10,MODO indie,2,33,0,34,0,7,0,0,0,121,0
+7579,Life in Bunker,,17,8,0,7,0,22,0,10,0,611,3
+7582,ChargeShot,,33,8,0,8,0,22,1,41,0,338,2
+7586,Zenohell,,4,2,0,7,0,6,2,23,0,36,0
+7596,Lift It,,20,55,2,50,2,64,0,599,2,51,0
+7599,Overfall,,15,22,0,17,0,83,2,11,0,430,3
+7600,Press X to Not Die,,35,12,0,12,0,28,0,31,0,344,0
+7655,Space Thinger,,4,11,0,13,0,67,0,35,0,172,0
+7676,SkyScrappers,,1,193,0,163,0,16,0,49,0,614,1
+7681,Stigmat,,77,29,0,25,0,6,0,0,0,259,11
+7696,Conquest of Elysium 4,Conquest of Elysium 3,11,7,1,6,1,165,1,45,1,87,2
+7697,The Dwarves,,2,30,0,34,0,401,0,34,0,428,0
+7717,Relive,,22,11,1,6,1,14772,17,33,1,852,0
+7721,Vicky Saves the Big Dumb World,,3,0,0,0,0,3129,2,2,0,77,0
+7734,Bitardia,,16,7,0,6,0,19,0,0,0,41,0
+7736,Fill Up!,,2,0,0,0,0,36,0,1,0,95,0
+7738,123 Slaughter Me Street,,4,1,0,1,0,2987,2,23,0,37,0
+7747,Jet Set Knights,Jet Set Radio,3,952,1,960,1,416,0,309,0,150,0
+7748,Stone Tales,,14,2,0,2,0,26,0,6,0,29,0
+7754,Perfect Universe - Play with Gravity,,4,29,0,24,0,179,0,34,0,826,0
+7783,Ratings War,,10,21,3,17,4,22,1,235,4,462,4
+7787,Welcome to Boon Hill,,6,118,0,117,0,14,0,1804,2,307,0
+7794,Star Sky - ブルームーン,Star Sky 2 - ブルームーン 2,15,32,0,26,0,12,0,8,0,123,0
+7825,Guardians of Orion,,612,14096,222,12414,203,15463,229,1560,12,1182,43
+7830,Hyper Bounce Blast,,2,1,0,2,0,3,0,1,0,511,0
+7831,Sakura Beach 2,,37,0,0,0,0,165,4,0,0,477,9
+7839,Dream Factory,,9,28,0,25,0,52,0,450,0,97,0
+7853,Herolike,,2,15,0,15,0,1272,1,46,0,96,0
+7854,Fist Slash: Of Ultimate Fury,,12,1,0,1,0,12,0,10,0,295,0
+7901,Acorn Assault: Rodent Revolution,,5,42,0,57,0,4,0,0,0,174,0
+7908,Expander,,8,0,0,0,0,890,8,2,0,54,0
+7909,Starlord,,1,0,0,0,0,148,0,9,0,547,0
+7916,System Shock: Enhanced Edition,,73,1355,17,1115,15,337,6,667,2,1660,13
+7923,Master of Orion 2,Master of Orion,10,25,2,30,2,148,0,8,2,1145,8
+7949,Reveal The Deep,,124,9,0,10,0,1,0,2,0,86,0
+7952,Tick's Tales,,1,8,0,6,0,0,0,15,0,10,0
+7966,Midsummer Night,,2,6,0,14,0,2,0,0,0,64,0
+7977,Villagers,,5,10,0,8,0,23,0,7,0,220,0
+7988,Boogeyman,,19,1,0,0,0,144,0,0,0,26,0
+7997,Stardew Valley,,3579,1406,236,1351,222,10,0,9434,969,225,27
+8040,Bionite: Origins,,1,195,0,176,0,110,0,5274,0,279,0
+8043,Robotpencil Presents: Painting with Confidence,Robotpencil Presents: Approachable Anatomy,1,4,1,4,1,3,0,0,0,9,0
+8045,Star Nomad 2,,6,13,0,10,0,213,3,21,0,6832,6
+8053,Shooting Stars!,,28,2,0,2,0,3,0,4,0,103,1
+8058,Red Comrades Save the Galaxy: Reloaded,,1,47,0,67,0,221,0,11,0,70,0
+8074,Blitz Breaker,,19,5,0,5,0,39,0,8,0,97,0
+8091,Magnetron,,1,17,0,16,0,20,0,35,0,33,0
+8093,Tacopocalypse,,2,0,0,0,0,84,0,1,0,73,0
+8104,SquareCells,,23,12,1,12,1,7,1,9,0,642,5
+8113,Monkey King Saga,,2,14,0,11,0,78,0,215,0,74,0
+8120,"Upwards, Lonely Robot",,1,4,0,8,0,196,0,10,0,49,1
+8123,Major\Minor,,23,51,0,44,0,8,0,0,0,461,0
+8137,Chronicles of a Dark Lord: Rhapsody Clash,Chronicles of a Dark Lord: Episode 1 Tides of Fate Complete,15,20,0,31,0,33,0,0,0,773,3
+8165,Into the Void,,31,263,3,185,3,19,0,254,2,166,0
+8172,The Legend of Dark Witch,,28,1,0,1,0,4,0,73,0,461,2
+8192,A Study in Steampunk: Choice by Gaslight,,13,10,2,10,1,18,1,9,0,591,1
+8218,Community College Hero: Trial by Fire,,22,16,6,14,6,25,5,36,6,162,2
+8224,Choice of Kung Fu,,4,11,1,13,2,25,2,14,1,366,1
+8239,Automata Empire,,9,12,0,12,0,54,0,29,0,52,0
+8242,Carpe Diem,,326,164,22,128,19,148,19,10,1,161,23
+8312,Tibetan Quest: Beyond the World's End,,14,22,1,24,2,55,1,13,1,54,0
+8316,A Chair in a Room : Greenwater,,8,2,0,2,0,9,0,1,0,296,4
+8342,Marmoset Hexels 3,,3,19,0,19,0,11,0,9,0,17,0
+8354,Nordenfelt,,2,3,0,3,0,9,0,3,0,135,0
+8369,Gems of the Aztecs,,28,1,0,1,0,15,0,4,0,26,0
+8378,The Walking Dead: Michonne - A Telltale Miniseries,The Walking Dead,207,512,23,435,21,598,36,79,0,1263,62
+8391,ABO MANDO,,22,3,0,2,0,644,22,6,0,21,0
+8402,Tiny Guardians,,20,4,0,4,0,14,0,9,0,14,1
+8408,Dungeons Are Random,,1,32,0,32,0,64,0,140,0,1173,0
+8412,Alchemist's Awakening,,4,4764,1,4626,1,29,0,17092,3,78,0
+8423,Space Pilgrim Episode II: Epsilon Indi,Space Pilgrim Episode I: Alpha Centauri,67,22,6,16,6,0,0,40,8,284,5
+8434,What's under your blanket !?,,212,12,0,14,0,2,0,0,0,195,0
+8450,Grenade Madness,,2,128,0,110,0,53,0,573,0,542,0
+8453,Monumental,,13,68,0,87,0,4,0,0,0,33,0
+8469,Warlords Battlecry III,,21,109,0,103,0,10,0,491,0,1816,6
+8489,Paws: A Shelter 2 Game,,9,69,0,68,0,2,0,129,0,426,2
+8501,Masked Shooters 2,,75,394,0,351,0,276,0,410,0,25423,13
+8506,Kitten Rampage,,3,17,0,11,0,403,1,28,0,392,0
+8513,Mathoria: It All Adds Up,,4,0,0,0,0,5973,2,0,0,5,0
+8521,Pythagoria,,7,3,0,3,0,3,0,3,0,6,0
+8527,Brushwood Buddies,,1,0,0,0,0,19,0,1,0,54,0
+8539,Rush for gold: Alaska,Rush for gold: California,3,2,0,2,0,15,0,4,0,12,0
+8576,GUILTY GEAR 2 -OVERTURE-,Guilty Gear Isuka,6,40,0,41,0,7,0,84,0,253,0
+8608,Super Mustache,,112,11,0,4,0,165,7,0,0,952,2
+8617,GOD EATER 2 Rage Burst,,93,0,0,0,0,1908,3,2,0,377,0
+8620,Gravity Compass,,2,0,0,0,0,0,0,0,0,16,0
+8636,Unending Galaxy,,9,19,0,19,0,16,0,35,0,180,0
+8647,Please Hold,,1,0,0,1,0,0,0,0,0,48,0
+8664,Ara Fell,,14,91,0,366,3,18,0,1030,1,308,1
+8706,Iron Madness,,8,268,0,308,0,119,0,57,0,5903,5
+8743,Techwars Online,,2,103,0,107,0,182,0,924,0,463,0
+8746,Crown and Council,,98,3,0,3,0,478,0,2,0,33,0
+8754,Love is Blind: Mutants,,31,20,0,26,0,12,0,0,0,40,0
+8766,Inexistence,,7,1,0,1,0,12,0,3,0,183,0
+8769,NO THING,,17,24,0,26,0,51,0,9,0,216,0
+8773,Zaccaria Pinball,,21,4813,6,4016,6,67,0,44221,18,37,0
+8781,Lost girl`s [diary],,34,28,1,15,1,475,6,0,0,28,1
+8786,Settled,,4,1,0,2,0,2,0,1,0,417,0
+8800,New York Taxi Simulator,New York Mysteries: High Voltage,1,15,0,6,0,190,0,9,0,234,0
+8802,Rail Cargo Simulator,,2,7,0,5,0,56,0,9,0,160,0
+8808,The Lonesome Fog,,2,3,0,4,0,4,0,23,0,56,0
+8836,RePete,,13,4,0,1,0,24,0,1,0,43,0
+8839,X-17,,1,1,0,1,0,2845,1,0,0,86,0
+8841,Fibbage XL,,12,11,1,14,1,189,0,21,1,134,1
+8856,Escape: Close Call,,4,19,0,13,0,775,2,79,0,91,0
+8882,Spells 'n' Stuff,,3,1,0,1,0,15,1,10,0,259,0
+8892,Nanobots,,1,2,0,2,0,470,1,2,0,42,0
+8902,Spunk and Moxie,,1,38,0,25,0,2,0,47,0,715,0
+8915,SAMOLIOTIK,,91,25,3,24,3,8,0,0,0,20,0
+8917,REDCON,,43,15,0,10,0,47,0,66,0,1434,8
+8934,MAZE LORD,,7,0,0,0,0,12,0,4,0,50,0
+8948,Ember Kaboom,,11,1,0,0,0,12,0,1,0,9,0
+8955,theBlu,,34,2,0,3,0,0,0,0,0,31,5
+8963,Nighttime Terror VR: Dessert Defender,,2,3,1,2,1,21,1,6,0,66,2
+8966,Thorne - Death Merchants,,7,2,0,1,0,5,0,8,0,156,1
+8967,Cranks and Goggles,,1,38,0,37,0,6,0,20,0,113,0
+8970,In Search of the Most Dangerous Town on the Internet: Where Cybercrime Goes to Hide,,27,4,0,48,0,12,0,0,0,285,0
+8985,Frederic: Resurrection of Music Director's Cut,Frederic: Resurrection of Music,18,32,0,33,0,10,0,54,0,173,0
+9000,TableTop Soccer,,13,92,0,106,0,124,0,600,0,578,0
+9010,Dear RED - Extended,,23,1,0,1,0,6,0,10,0,51,0
+9011,Ninja Outbreak,,9,19,0,6,0,6,0,16,0,536,0
+9016,Link,,11,5,0,5,0,23,0,17,0,115,0
+9024,XorceD - Sashiro's Laedrum,,1,255,1,230,1,16,0,685,1,39,0
+9027,Neon Hardcorps,,58,0,0,0,0,12,0,0,0,44,11
+9052,Amaranthine,,7,1,0,1,0,7,0,1,0,71,0
+9064,Skedaddle,,3,6,0,4,0,16,0,19,0,100,0
+9087,Atlas Reactor VR Character Viewer,Atlas Reactor,7,3,0,3,0,8,0,7,0,48,0
+9104,Mushroom Wars 2,Mushroom Wars,2,1613,0,1542,0,6,0,6889,1,3232,0
+9125,VR Baseball,,1,2,0,2,0,3,0,4,0,125,0
+9128,Last Heroes 3,,3,0,0,0,0,14,0,1,0,33,0
+9130,Grim Legends 3: The Dark City,,3,38,3,42,3,33,1,14,2,93,2
+9140,Within,,11,14,0,15,0,4,0,0,0,73,4
+9145,Epsilon corp.,,14,68,0,131,1,35,0,0,0,93,1
+9155,Auro: A Monster-Bumping Adventure,,1,235,0,485,0,52,0,816,0,10,0
+9164,Blamdown: Udder Fury,,2,0,0,0,0,1,0,21,0,73,0
+9184,Massive,,2,101,0,78,0,200,0,58,0,1099,1
+9219,8i - Make VR Human,,5,4,0,3,0,23,0,3,0,129,2
+9228,Tomoyo After ~It's a Wonderful Life~ English Edition,,4,29,2,29,2,16,1,32,1,175,2
+9230,Bottle,,2,7,0,7,0,5,0,4,0,48,0
+9266,Xcinerator,,1,5,0,5,0,8,0,4,0,17,0
+9278,Maui,,70,3393,25,2665,20,26072,65,14,0,357,1
+9285,Sketchfab VR,,14,1,0,2,0,22,1,55,0,157,5
+9286,Hiiro,,10,34,0,31,0,31,0,9,0,733,0
+9287,Event Horizon,,1,1,0,0,0,27,0,4,0,159,0
+9310,Shaolin vs Wutang,,2,13,0,13,0,2,0,34,0,1384,1
+9311,Idling to Rule the Gods,,112,75,0,82,0,100,1,301,0,153,0
+9330,Mugen Souls Z,Mugen Souls,2,35,0,40,0,4,0,588,0,111,0
+9335,Evo Explores,,4,0,0,0,0,134,0,1,0,158,1
+9340,Khimera: Destroy All Monster Girls,,23,0,0,0,0,16331,18,6,0,17,1
+9341,Approaching Blocks,,8,1,0,1,0,68,1,3,0,83,3
+9355,SMASHING THE BATTLE,,20,0,0,0,0,10,0,1,0,99,1
+9400,Urban Pirate,,8,13,0,14,0,639,0,21,0,291,0
+9407,Elisa: The Innkeeper - Prequel,,72,152,6,153,6,879,15,52,0,59,1
+9412,Memory Oblivion Box,,2,6,0,8,0,13,1,1,0,6,0
+9414,Miko Mole,,6,1,0,1,0,600,6,5,0,37,0
+9428,Killbot,,1,15114,1,14844,1,103,0,356,0,25687,1
+9449,Major\Minor - Complete Edition,,3,45,0,41,0,93,0,7,0,346,0
+9452,Johnny Graves—The Unchosen One,,2,48,0,46,0,59,0,155,0,1363,0
+9476,IrreVRsible,,1,3,0,2,0,22,1,30,0,36,0
+9481,BoX -containment-,,3,5,0,5,0,118,0,37,0,127,0
+9482,Drunk Wizards,,2,2,0,1,0,1327,0,2,0,93,0
+9485,Slash or Die,,6,7,0,8,0,42,0,2,0,258,0
+9505,Evil Maze,,68,1,0,1,0,4,0,2,0,22,0
+9508,Megapolis,,13,10,0,10,0,308,0,5,0,187,0
+9514,Arachnophobia,,1,11,0,8,0,0,0,0,0,129,0
+9519,Disgraced,,3,5046,1,4599,1,935,0,2658,0,83,0
+9522,Machine Made: Rebirth,,5,0,0,0,0,3,0,5,0,69,0
+9531,OESE,,1,2,0,2,0,6,0,26,0,48,0
+9536,Shift,,5,1,0,1,0,1,0,1,0,56,1
+9540,Star Merc,,5,31,0,27,0,104,0,5,0,1000,0
+9549,Con Amore,,1,11,0,11,0,10,0,4,0,92,0
+9563,Fruit Ninja VR,,26,4,1,1,0,12,0,23,0,182,9
+9574,Tetradecagon,,1,5,0,5,0,10,0,4,0,158,0
+9596,Just Deserts,,10,11,0,12,0,8,0,5,0,198,1
+9603,Unforgiving Trials: The Darkest Crusade,,89,9,1,9,0,18,0,483,33,354,2
+9618,Rabbit Island,,8,2,0,2,0,46,0,0,0,24,0
+9625,Aiball: Drunks,,1,10,0,10,0,30,0,14,0,40,0
+9641,Mahjong Destiny,,1,0,0,0,0,44,0,0,0,6,0
+9677,RX squad,,2,4,0,3,0,2109,2,6,0,20,0
+9689,ViveSpray,,2,3,0,3,0,47,0,3,0,59,0
+9748,Funfair Ride Simulator 3,,4,36,0,22,0,179,0,193,0,346,0
+9773,Dark Parables: Rise of the Snow Queen Collector's Edition,Dark Parables: The Little Mermaid and the Purple Tide Collector's Edition,1,3,1,3,1,8,1,1,1,21,1
+9779,The Path of Greatest Resistance,,3,0,0,0,0,15,1,7,0,626,3
+9792,Mahjong Deluxe 2: Astral Planes,Mahjong Deluxe 3,1,4,0,3,0,42,0,144,0,24,0
+9801,Emerland Solitaire: Endless Journey,,3,111,0,112,0,2348,2,9,0,149,0
+9804,Acan's Call: Act 1,,3,1,0,1,0,4,0,2,0,316,0
+9812,Francisca,,9,6,0,6,0,13,0,17,0,25,0
+9826,Strike.is: The Game,,298,10851,200,8643,177,22010,265,462,17,9233,69
+9828,50 years,,1,10,0,10,0,560,0,28,0,394,0
+9845,Elven Assassin,,1,27,0,28,0,1586,0,297,0,2130,0
+9849,Graveyard Smash,,2,13,0,62,0,289,2,0,0,1368,2
+9855,Lew Pulsipher's Doomstar,,2,20,0,25,0,91,0,35,0,67,0
+9864,My Lil' Donut,,4,0,0,0,0,63,0,1,0,243,0
+9878,Kindred Spirits on the Roof Drama CD Vol.4,Kindred Spirits on the Roof,1,2,0,5,0,0,0,0,0,11,0
+9906,Driftwood The Visual Novel,,1,98,0,90,0,2540,1,46,0,46,0
+9908,Thirst VR,,1,0,0,0,0,1,0,2,0,148,1
+9922,VR Gallery,,1,3,0,3,0,4,0,1,0,75,1
+9930,Green Moon 2,Green Moon,1,7,1,9,1,8,1,63,1,235,0
+9940,Oh No! Bugs!,,3,73,0,80,0,3678,0,3,0,331,0
+9943,ALONE?,,4,64,0,73,0,1431,1,192,1,104,1
+9945,Orbital X,,2,2,0,1,0,231,0,4,0,216,0
+9954,Everything is Peachy,,1,3,0,3,0,68,0,5,0,35,0
+9958,Sakura Shrine Girls,,7,4,0,0,0,160,1,2,0,321,5
+9970,Lectrovolt II,,1,100,0,106,0,37,0,209,0,1676,0
+9972,Minds Eyes,,57,5,0,5,0,15384,34,19,0,41,0
+9975,Streamer Simulator,,1,27,0,21,0,301,1,30,0,494,1
+9996,Behind The Schemes,,1,11,0,48,0,2,0,0,0,39,0

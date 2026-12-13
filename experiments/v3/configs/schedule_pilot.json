@@ -1,0 +1,18 @@
+{
+  "objective": "Verify the V2.3 optimizer schedule and assess early cold-validation performance",
+  "epochs": 3,
+  "updates_per_epoch": 4,
+  "batch_size": 4096,
+  "initialization_seed": 42,
+  "training_seed": 44,
+  "calibration_seed": 43,
+  "calibration_pairs": 50000,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.000001,
+  "bpr_regularization": 0.000001,
+  "gradient_clip": 5.0,
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 4,
+  "minimum_learning_rate": 0.00001,
+  "minimum_checkpoint_delta": 0.0001
+}

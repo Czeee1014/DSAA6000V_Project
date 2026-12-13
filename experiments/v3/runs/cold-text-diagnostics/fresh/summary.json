@@ -1,0 +1,57 @@
+{
+  "protocol": "strict_item_cold_start",
+  "split": "fresh",
+  "users": 56375,
+  "candidates": 890,
+  "targets": 340369,
+  "warm_items_with_content": 6221,
+  "tfidf_settings": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_document_frequency": 2,
+    "maximum_features": 30000
+  },
+  "ablation_fields": {
+    "tfidf_all_fields": null,
+    "tfidf_no_title": [
+      "genre",
+      "tags",
+      "description"
+    ],
+    "tfidf_tags_genres": [
+      "genre",
+      "tags"
+    ],
+    "tfidf_description": [
+      "description"
+    ]
+  },
+  "bootstrap_seed": 417,
+  "bootstrap_replicates": 1000,
+  "min_game_examples_targets": 100,
+  "title_minus_no_title": {
+    "ndcg20_delta": 0.011602450171632703,
+    "paired_user_ci95": [
+      0.011164414065777839,
+      0.012043065358417772
+    ]
+  },
+  "tfidf_minus_whitened": {
+    "ndcg20_delta": 0.1720378564391482,
+    "paired_user_ci95": [
+      0.1704144167421156,
+      0.17379749196613392
+    ]
+  },
+  "elapsed_seconds": 176.3860794,
+  "data_sha256": {
+    "experiments/v3/data/fresh-cold-seed6043/warm_train.csv": "fcf01e8d816c1255e2c885b60189f99e7c3a1e0ff3cd717f14286f6bab7af959",
+    "experiments/v3/data/fresh-cold-seed6043/cold_test_candidates.csv": "5baa0c2e5738b49e8d1dc9e78c26aab243f6e1e84e2f2d8d7b322fffbf81d067",
+    "experiments/v3/data/fresh-cold-seed6043/cold_test_interactions_content.csv": "63c9de6aaf952cf2ae1281cc85bbd0564ac828d696beb5fb919dfe914f3b9b5f",
+    "data/processed/content_embeddings/content_features.csv": "ad0ad614e413452817b0abc44b4d8c1ec00aee0da2efa4819c9753083881c936",
+    "data/processed/content_embeddings/game_embeddings.npy": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+    "experiments/v3/configs/teacher_feedback.json": "f81b796b26fdf9a19813e540ed5f3f7e9efc89705f432fae43554060ac9087b3"
+  }
+}

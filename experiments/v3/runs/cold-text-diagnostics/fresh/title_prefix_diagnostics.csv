@@ -1,0 +1,11 @@
+title_group,scorer,candidates,targets,target_hits_at_20,target_hit_rate_at_20
+shared_warm_title_prefix,tfidf_all_fields,151,73330,13929,0.18994954316105278
+shared_warm_title_prefix,tfidf_no_title,151,73330,14758,0.201254602481931
+shared_warm_title_prefix,tfidf_tags_genres,151,73330,17113,0.23336969862266466
+shared_warm_title_prefix,tfidf_description,151,73330,7389,0.100763671075958
+shared_warm_title_prefix,whitened_content,151,73330,21980,0.2997408973135143
+other_titles,tfidf_all_fields,739,267039,99241,0.3716348548339381
+other_titles,tfidf_no_title,739,267039,98120,0.36743696613603255
+other_titles,tfidf_tags_genres,739,267039,65476,0.24519264976276872
+other_titles,tfidf_description,739,267039,57922,0.21690464688678432
+other_titles,whitened_content,739,267039,36301,0.1359389452476979

@@ -1,0 +1,92 @@
+{
+  "protocol": "strict_item_cold_start",
+  "split": "historical",
+  "users": 53919,
+  "candidates": 890,
+  "targets": 292617,
+  "training_interactions": 2621841,
+  "users_without_content_profile": 53,
+  "maximum_candidate_training_degree": 0,
+  "degree_routed_scorer_on_this_protocol": "whitened_content",
+  "fusion_minus_whitened_content": {
+    "Recall@20": {
+      "delta": -0.052025388338323375,
+      "paired_user_ci95": [
+        -0.05372879368953582,
+        -0.05042759557766474
+      ]
+    },
+    "NDCG@20": {
+      "delta": -0.029246788525954356,
+      "paired_user_ci95": [
+        -0.030060910233185478,
+        -0.028492174633589655
+      ]
+    }
+  },
+  "frozen_plan": {
+    "content_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "whitening_exponent": 0.25,
+    "covariance_ridge_mean_eigenvalue_fraction": 0.1,
+    "projected_weight": 0.5,
+    "checkpoint_epoch": 15,
+    "historical_checkpoint": "experiments/v3/runs/schedule15-seed42/best_model.pt",
+    "historical_checkpoint_sha256": "8c6c878a8ebc22b401ded173a71ed981a29ac94cb8b197d929a13c9ad4afdfe0",
+    "fresh_item_seed": 6043,
+    "fresh_item_count": 890,
+    "excluded_previous_holdout": "experiments/v3/runs/content-geometry-warm-holdout/heldout_items.csv",
+    "excluded_previous_holdout_sha256": "855c21f2e055de1b396021bd4839dc27e1eca4acebaa43e073fbc3ee56dd6993",
+    "fresh_training_config": "experiments/v3/configs/schedule_pilot.json",
+    "fresh_learning_rates": [
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.0003,
+      0.00015,
+      0.00015,
+      0.00015,
+      0.00015,
+      0.00015,
+      0.00015,
+      0.00015,
+      0.00015,
+      0.00015
+    ],
+    "bootstrap_seed": 1643,
+    "bootstrap_replicates": 2000
+  },
+  "data_sha256": {
+    "experiments/v3/configs/frozen_cold_replication.json": "4f17d0687f2c986321903bc1254a1abdcd8e9b619fce8d79ba1e62f89b8351d5",
+    "data/processed/content_embeddings/game_embeddings.npy": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+    "data/splits/cold_start_rebalanced/warm_train.csv": "1691791fd9729002dad4cef527023cb82181903112d1e81bcf5bb8726bc4de17",
+    "data/graphs/cold_start/normalized_adjacency.npz": "092a5a667ce5600c4709c1cc116998d0c53a8241b5aa1d1fd048e0cfe138f013",
+    "data/splits/cold_start_rebalanced/cold_test_candidates.csv": "11d96773b025ff2c062ecae7e67a536816b11410a946dcf8ed937a3e796ed876",
+    "data/splits/cold_start_rebalanced/cold_test_interactions_content.csv": "f62a252045c35987c88687186f8386688fc37d9a9f67ca7e5747d826e4618745",
+    "experiments/v3/runs/schedule15-seed42/best_model.pt": "8c6c878a8ebc22b401ded173a71ed981a29ac94cb8b197d929a13c9ad4afdfe0",
+    "experiments/v3/configs/teacher_feedback.json": "f81b796b26fdf9a19813e540ed5f3f7e9efc89705f432fae43554060ac9087b3",
+    "data/processed/content_embeddings/content_features.csv": "ad0ad614e413452817b0abc44b4d8c1ec00aee0da2efa4819c9753083881c936"
+  },
+  "content_baseline_settings": {
+    "protocols": {
+      "strict_item_cold_start": "Item-disjoint holdout with zero training interactions for every candidate",
+      "interaction_sparsity": "Nested retained training edges with full-catalog ranking and degree-stratified metrics"
+    },
+    "content_knn": {
+      "neighbors_per_candidate": 128,
+      "cosine_kernel_scale": 12.0
+    },
+    "tfidf_profile": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_document_frequency": 2,
+      "maximum_features": 30000
+    },
+    "degree_routing": {
+      "full_collaborative_degree": 6
+    }
+  }
+}

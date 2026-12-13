@@ -1,0 +1,76 @@
+{
+  "protocol": "interaction_sparsity",
+  "fixed_graph_weight": 0.5,
+  "candidate_policy": "Full 10,050-game catalog with the corresponding retained train positives masked",
+  "content_eligibility_policy": "Content scorers abstain for missing profiles or metadata. Fusion uses graph alone there.",
+  "degree_groups": "Groups use the current retained training graph. Ranking remains full-catalog.",
+  "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch_version": "2.0.1",
+  "data_sha256": {
+    "experiments/v3/configs/frozen_cold_replication.json": "4f17d0687f2c986321903bc1254a1abdcd8e9b619fce8d79ba1e62f89b8351d5",
+    "data/processed/content_embeddings/game_embeddings.npy": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+    "data/splits/sparsity/test.csv": "8b7da6c87f334f96196322c2465b403463de80b8f38f8289b1c439756f48113e",
+    "experiments/v3/configs/teacher_feedback.json": "f81b796b26fdf9a19813e540ed5f3f7e9efc89705f432fae43554060ac9087b3"
+  },
+  "levels": [
+    {
+      "level": "S100",
+      "training_pairs": 2590328,
+      "users_without_content_profile": 178,
+      "bpr_checkpoint_epoch": 100,
+      "lightgcn_checkpoint_epoch": 300,
+      "elapsed_seconds": 18.1853259,
+      "data_sha256": {
+        "data/splits/sparsity/S100/train.csv": "1bbeab91a5b358c0b5cdd33bdebea50f968d6596f8b01a6257df45be126c8ab3",
+        "data/graphs/sparsity/S100/normalized_adjacency.npz": "48903b2bbb4f86049b6df791b72f2054573d525bf473abb7d69362a94c31bbe8",
+        "experiments/results/bpr_mf/best_model.pt": "c0227f5b36eae34fc2d570e3ed740948a0a5ab56293da1893d74228287045e01",
+        "experiments/results/lightgcn_accumulation/LG_A4_extended/best_model.pt": "9204f6e37114b4ae5f0aa524ab541dc726af407deda4c182171d681fa2b3f56c"
+      }
+    },
+    {
+      "level": "S40",
+      "training_pairs": 1036131,
+      "users_without_content_profile": 416,
+      "bpr_checkpoint_epoch": 77,
+      "lightgcn_checkpoint_epoch": 1,
+      "elapsed_seconds": 7.529203700000004,
+      "data_sha256": {
+        "data/splits/sparsity/S40/train.csv": "5201db448a9703af844fe63e64367bffe108880b3413b4347a322580aca4f649",
+        "data/graphs/sparsity/S40/normalized_adjacency.npz": "1e2306c6e829f6e4b0d60fae12dadf506dae5a0b1880d5d463eee2fb8cd8da3f",
+        "experiments/final_phase4/bpr_mf_sparsity/S40/best_model.pt": "c795b45dbea2616ed11f77d66b33d984a3e1bb6d3f5f1a6b8dc794e11b820c24",
+        "experiments/final_phase4/lightgcn_sparsity_v2/S40/best_model.pt": "788c516229bc0c5be1b06b884760db23ead710d9158660e06ddd0242cc35220f"
+      }
+    },
+    {
+      "level": "S20",
+      "training_pairs": 518066,
+      "users_without_content_profile": 770,
+      "bpr_checkpoint_epoch": 29,
+      "lightgcn_checkpoint_epoch": 1,
+      "elapsed_seconds": 6.289621199999999,
+      "data_sha256": {
+        "data/splits/sparsity/S20/train.csv": "2ebfada3e2dbde6dacfeb2de6a221c095dbf715b906c7f384ee4e5488a43e73d",
+        "data/graphs/sparsity/S20/normalized_adjacency.npz": "be8f7557ef84dce2b9c1dbb18e1e23f8824daf689dd919d8b966071e8f7e37da",
+        "experiments/final_phase4/bpr_mf_sparsity/S20/best_model.pt": "a14ce0059021979a0e005f7e2ab73582306c85b5b144c0239c93f00d50ed4ef5",
+        "experiments/final_phase4/lightgcn_sparsity_v2/S20/best_model.pt": "e6ea7e4af7bb8a4c51f257345ca45bc7806760df8be07d19a3885355865503a2"
+      }
+    },
+    {
+      "level": "S10",
+      "training_pairs": 259033,
+      "users_without_content_profile": 1498,
+      "bpr_checkpoint_epoch": 3,
+      "lightgcn_checkpoint_epoch": 3,
+      "elapsed_seconds": 6.282876899999998,
+      "data_sha256": {
+        "data/splits/sparsity/S10/train.csv": "c83646a5fe8abec3c8294c6381ab9aaf86413631e46b194b02ddef1187550577",
+        "data/graphs/sparsity/S10/normalized_adjacency.npz": "9084a15ab5934a03394550acd58ac3f6d82cbd08466b9362aa93189abe8f7b05",
+        "experiments/final_phase4/bpr_mf_sparsity/S10/best_model.pt": "daac7cfcf867908943895177ffc239f5c9e70fb09856f19da60ef904b774a6dc",
+        "experiments/final_phase4/lightgcn_sparsity_v2/S10/best_model.pt": "af6e08af49a480502b7a44d6caa86986141ce9890ec3730894e97df8264eec50"
+      }
+    }
+  ],
+  "degree_routing": {
+    "full_collaborative_degree": 6
+  }
+}
