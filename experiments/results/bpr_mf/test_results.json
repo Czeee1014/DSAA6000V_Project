@@ -1,0 +1,13 @@
+{
+    "users_evaluated": 63273,
+    "test_interactions": 327990,
+    "evaluation": "Full ranking over all 10050 items",
+    "masking": "Training interactions excluded",
+    "Recall@10": 0.26077608316804485,
+    "NDCG@10": 0.2132479276657824,
+    "Recall@20": 0.3564127102026196,
+    "NDCG@20": 0.24429676690189064,
+    "model": "BPR-MF",
+    "best_epoch": 100,
+    "best_validation_ndcg20": 0.24351375844448792
+}

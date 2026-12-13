@@ -1,0 +1,36 @@
+{
+    "model": "Personalized Fusion LightGCN V2.2",
+    "protocol": "Strict Item Cold-Start",
+    "controlled_change_vs_v2": "calibration estimated from the same model instance that is subsequently trained",
+    "calibration": {
+        "cf_center": 0.0012388786999508739,
+        "cf_scale": 0.001952248509041965,
+        "semantic_center": 0.5197698473930359,
+        "semantic_scale": 0.19608458876609802,
+        "sampled_pairs": 50000,
+        "method": "fixed pooled warm positive/negative mean-std from same initialized model instance"
+    },
+    "calibration_policy": "fixed after initialization; no per-epoch refresh",
+    "gate_inputs": [
+        "LightGCN user embedding",
+        "projected warm-history semantic profile",
+        "normalized log1p warm-history count",
+        "profile validity"
+    ],
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-06,
+    "bpr_regularization": 1e-06,
+    "batch_size": 4096,
+    "samples_per_epoch": 409600,
+    "micro_batches_per_epoch": 100,
+    "optimizer_updates_per_epoch": 1,
+    "max_epochs": 40,
+    "early_stopping_patience": 10,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "train_interactions": 2621841,
+    "validation_interactions": 290386,
+    "warm_items": 8040,
+    "validation_candidates": 890
+}

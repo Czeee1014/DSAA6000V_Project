@@ -1,0 +1,43 @@
+{
+    "model": "Content-Based",
+    "profile_method": "Mean of training-positive game embeddings",
+    "similarity": "Cosine similarity",
+    "users_evaluated": 63272,
+    "users_with_valid_profiles": 63094,
+    "users_without_valid_profiles": 178,
+    "content_eligible_items": 8891,
+    "total_catalog_items": 10050,
+    "validation_interactions": 328034,
+    "evaluation": "Full ranking over content-eligible catalog items",
+    "masking": "Standard training interactions excluded",
+    "Recall@10": 0.024131111636694073,
+    "NDCG@10": 0.017145669337709394,
+    "Recall@20": 0.03410246226462965,
+    "NDCG@20": 0.020324966083512187,
+    "profile_statistics": {
+        "training_interactions": 2590328,
+        "training_interactions_with_content": 2404598,
+        "users_with_content_history": 67912,
+        "users_with_valid_profiles": 67912,
+        "users_without_valid_profiles": 491
+    },
+    "validation_results": {
+        "model": "Content-Based",
+        "profile_method": "Mean of training-positive game embeddings",
+        "similarity": "Cosine similarity",
+        "users_evaluated": 63272,
+        "users_with_valid_profiles": 63094,
+        "users_without_valid_profiles": 178,
+        "content_eligible_items": 8891,
+        "total_catalog_items": 10050,
+        "validation_interactions": 328034,
+        "evaluation": "Full ranking over content-eligible catalog items",
+        "masking": "Standard training interactions excluded",
+        "Recall@10": 0.024131111636694073,
+        "NDCG@10": 0.017145669337709394,
+        "Recall@20": 0.03410246226462965,
+        "NDCG@20": 0.020324966083512187
+    },
+    "user_profiles_file": "experiments/results/content_based/user_profiles.npy",
+    "total_runtime_seconds": 20.373851776123047
+}

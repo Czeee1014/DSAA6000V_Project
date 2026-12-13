@@ -1,0 +1,15 @@
+{
+    "users_evaluated": 63273,
+    "test_interactions": 327990,
+    "evaluation": "Full ranking over all 10050 items",
+    "masking": "Only this split's training interactions excluded",
+    "Recall@10": 0.23386375705636211,
+    "NDCG@10": 0.18085905978158984,
+    "Recall@20": 0.32669523904568004,
+    "NDCG@20": 0.2120372895932725,
+    "model": "BPR-MF",
+    "split": "S80",
+    "train_interactions": 2072262,
+    "best_epoch": 94,
+    "best_validation_ndcg20": 0.21174243755516925
+}

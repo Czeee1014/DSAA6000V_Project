@@ -1,0 +1,48 @@
+{
+    "overall_paired_user_metrics": {
+        "Recall@10": {
+            "content_based_macro": 0.08952085440941039,
+            "enhanced_macro": 0.03999722412748002,
+            "enhanced_minus_content_based": -0.04952363028193038,
+            "enhanced_better_user_fraction": 0.09050612956471744,
+            "tie_user_fraction": 0.677868654834103,
+            "content_based_better_user_fraction": 0.23162521560117955
+        },
+        "NDCG@10": {
+            "content_based_macro": 0.06588911016338736,
+            "enhanced_macro": 0.03197072075690236,
+            "enhanced_minus_content_based": -0.03391838940648499,
+            "enhanced_better_user_fraction": 0.12561434744709657,
+            "tie_user_fraction": 0.6221369090673047,
+            "content_based_better_user_fraction": 0.2522487434855988
+        },
+        "Recall@20": {
+            "content_based_macro": 0.15500571985500225,
+            "enhanced_macro": 0.06449241917827847,
+            "enhanced_minus_content_based": -0.0905133006767238,
+            "enhanced_better_user_fraction": 0.10563994139357184,
+            "tie_user_fraction": 0.5403475583745989,
+            "content_based_better_user_fraction": 0.35401250023182923
+        },
+        "NDCG@20": {
+            "content_based_macro": 0.08874298890685366,
+            "enhanced_macro": 0.040897629075038744,
+            "enhanced_minus_content_based": -0.047845359831814926,
+            "enhanced_better_user_fraction": 0.15514011758378307,
+            "tie_user_fraction": 0.4505832823309038,
+            "content_based_better_user_fraction": 0.3942766000853132
+        }
+    },
+    "user_count": 53919,
+    "test_interaction_count": 292617,
+    "training_trajectory": {
+        "epochs_recorded": 17,
+        "best_epoch_by_ndcg20": 2,
+        "best_validation_ndcg20": 0.1233880263799183,
+        "last_epoch": 17,
+        "last_validation_ndcg20": 0.0234180509227671,
+        "content_gate_at_best_epoch": 0.1100620031356811,
+        "learning_rate_at_best_epoch": 0.001
+    },
+    "interpretation_guardrail": "These are post-hoc descriptive diagnostics on the fixed test set. Do not tune the model using these results and then treat this same test set as an untouched final evaluation."
+}

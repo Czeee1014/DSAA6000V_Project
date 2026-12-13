@@ -1,0 +1,21 @@
+{
+    "model": "LightGCN",
+    "split": "S80",
+    "train_interactions": 2072262,
+    "last_epoch": 11,
+    "best_epoch": 1,
+    "best_validation_ndcg20": 0.16608563556230624,
+    "best_validation": {
+        "users_evaluated": 63272,
+        "Recall@10": 0.18085912436583687,
+        "NDCG@10": 0.14431922881380357,
+        "Recall@20": 0.24795822109822838,
+        "NDCG@20": 0.16608563556230624
+    },
+    "optimizer_updates_per_epoch": 127,
+    "total_optimizer_updates": 1397,
+    "total_training_time_seconds": 359.7890520095825,
+    "early_stopping": true,
+    "best_checkpoint": "experiments/results/lightgcn_sparsity/S80/best_model.pt",
+    "history": "experiments/results/lightgcn_sparsity/S80/training_history.csv"
+}

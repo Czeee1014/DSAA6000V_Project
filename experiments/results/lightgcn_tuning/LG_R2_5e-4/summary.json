@@ -1,0 +1,18 @@
+{
+    "experiment": "LG_R2_5e-4",
+    "regularization": 0.0005,
+    "best_epoch": 3,
+    "last_epoch": 13,
+    "best_validation_ndcg20": 0.17863894598080077,
+    "best_validation": {
+        "users_evaluated": 63272,
+        "Recall@10": 0.18795796373178908,
+        "NDCG@10": 0.15709721435685903,
+        "Recall@20": 0.2560838918341554,
+        "NDCG@20": 0.17863894598080077
+    },
+    "total_training_time_seconds": 401.09535694122314,
+    "early_stopping": true,
+    "checkpoint": "experiments/results/lightgcn_tuning/LG_R2_5e-4/best_model.pt",
+    "history": "experiments/results/lightgcn_tuning/LG_R2_5e-4/training_history.csv"
+}

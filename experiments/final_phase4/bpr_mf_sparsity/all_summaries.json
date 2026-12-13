@@ -1,0 +1,102 @@
+[
+    {
+        "model": "BPR-MF",
+        "split": "S80",
+        "train_interactions": 2072262,
+        "last_epoch": 100,
+        "best_epoch": 94,
+        "best_validation_ndcg20": 0.21174243755516925,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.23209250510805585,
+            "NDCG@10": 0.1801229042446904,
+            "Recall@20": 0.3266762045810438,
+            "NDCG@20": 0.21174243755516925
+        },
+        "total_optimizer_updates": 50600,
+        "total_training_time_seconds": 1382.9344699382782,
+        "early_stopping": false,
+        "best_checkpoint": "experiments/results/bpr_mf_sparsity/S80/best_model.pt",
+        "history": "experiments/results/bpr_mf_sparsity/S80/training_history.csv"
+    },
+    {
+        "model": "BPR-MF",
+        "split": "S60",
+        "train_interactions": 1554197,
+        "last_epoch": 90,
+        "best_epoch": 90,
+        "best_validation_ndcg20": 0.18508471091325657,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.20842652809664072,
+            "NDCG@10": 0.1545784064451958,
+            "Recall@20": 0.2977535989071129,
+            "NDCG@20": 0.18508471091325657
+        },
+        "total_optimizer_updates": 34200,
+        "total_training_time_seconds": 1113.2268817424774,
+        "early_stopping": true,
+        "best_checkpoint": "experiments/results/bpr_mf_sparsity/S60/best_model.pt",
+        "history": "experiments/results/bpr_mf_sparsity/S60/training_history.csv"
+    },
+    {
+        "model": "BPR-MF",
+        "split": "S40",
+        "train_interactions": 1036131,
+        "last_epoch": 87,
+        "best_epoch": 77,
+        "best_validation_ndcg20": 0.16451475530841247,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.187135619672394,
+            "NDCG@10": 0.1362375424051851,
+            "Recall@20": 0.27060801937427975,
+            "NDCG@20": 0.16451475530841247
+        },
+        "total_optimizer_updates": 22011,
+        "total_training_time_seconds": 962.8494107723236,
+        "early_stopping": true,
+        "best_checkpoint": "experiments/results/bpr_mf_sparsity/S40/best_model.pt",
+        "history": "experiments/results/bpr_mf_sparsity/S40/training_history.csv"
+    },
+    {
+        "model": "BPR-MF",
+        "split": "S20",
+        "train_interactions": 518066,
+        "last_epoch": 39,
+        "best_epoch": 29,
+        "best_validation_ndcg20": 0.14261081240509382,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.16579201908599667,
+            "NDCG@10": 0.11885267158625783,
+            "Recall@20": 0.23621723884278187,
+            "NDCG@20": 0.14261081240509382
+        },
+        "total_optimizer_updates": 4953,
+        "total_training_time_seconds": 388.17803955078125,
+        "early_stopping": true,
+        "best_checkpoint": "experiments/results/bpr_mf_sparsity/S20/best_model.pt",
+        "history": "experiments/results/bpr_mf_sparsity/S20/training_history.csv"
+    },
+    {
+        "model": "BPR-MF",
+        "split": "S10",
+        "train_interactions": 259033,
+        "last_epoch": 13,
+        "best_epoch": 3,
+        "best_validation_ndcg20": 0.09028379397103085,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.09701870461423198,
+            "NDCG@10": 0.06955635707706856,
+            "Recall@20": 0.15844617199943742,
+            "NDCG@20": 0.09028379397103085
+        },
+        "total_optimizer_updates": 832,
+        "total_training_time_seconds": 122.90655374526978,
+        "early_stopping": true,
+        "best_checkpoint": "experiments/results/bpr_mf_sparsity/S10/best_model.pt",
+        "history": "experiments/results/bpr_mf_sparsity/S10/training_history.csv"
+    }
+]

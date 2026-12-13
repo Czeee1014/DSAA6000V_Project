@@ -1,0 +1,16 @@
+{
+    "audit": "Cold-Start Score-Space Alignment Audit",
+    "checkpoint_epoch": 2,
+    "users": 53919,
+    "candidates": 890,
+    "mean_per_user_spearman_score_correlation": 0.8277648667174973,
+    "median_per_user_spearman_score_correlation": 0.8416932221231965,
+    "mean_spearman_for_valid_content_profiles": 0.8277648667174973,
+    "mean_top10_overlap_fraction": 0.33143975222092403,
+    "mean_top20_overlap_fraction": 0.3012333314786995,
+    "candidate_rank_correlation_cb_vs_lg": 0.8707164498547317,
+    "candidate_top20_exposure_correlation_cb_vs_lg": 0.08997255701073273,
+    "cb_top20_hits_total": 35483,
+    "lg_top20_hits_total": 19380,
+    "interpretation_note": "Descriptive score/ranking alignment analysis on the already-used test set. Do not tune a model on these results and claim this test set is untouched."
+}

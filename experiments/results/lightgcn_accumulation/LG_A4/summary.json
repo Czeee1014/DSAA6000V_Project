@@ -1,0 +1,23 @@
+{
+    "experiment": "LG_A4",
+    "accumulation_steps": 4,
+    "regularization": 0.001,
+    "best_epoch": 40,
+    "last_epoch": 40,
+    "best_validation_ndcg20": 0.1933945696012351,
+    "best_validation": {
+        "users_evaluated": 63272,
+        "Recall@10": 0.2033821153193619,
+        "NDCG@10": 0.1706148404392608,
+        "Recall@20": 0.2768588097922104,
+        "NDCG@20": 0.1933945696012351
+    },
+    "optimizer_updates_per_epoch": 159,
+    "total_optimizer_updates": 6360,
+    "total_training_samples_processed": 103613120,
+    "total_training_time_seconds": 1874.1035435199738,
+    "average_epoch_time_seconds": 46.85258858799934,
+    "early_stopping": false,
+    "checkpoint": "experiments/results/lightgcn_accumulation/LG_A4/best_model.pt",
+    "history": "experiments/results/lightgcn_accumulation/LG_A4/training_history.csv"
+}

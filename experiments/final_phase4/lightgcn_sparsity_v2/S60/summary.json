@@ -1,0 +1,25 @@
+{
+    "model": "LightGCN",
+    "experiment_version": "v2",
+    "split": "S60",
+    "train_interactions": 1554197,
+    "last_epoch": 150,
+    "best_epoch": 118,
+    "best_validation_ndcg20": 0.16599827482338234,
+    "best_validation": {
+        "users_evaluated": 63272,
+        "Recall@10": 0.18303515589507874,
+        "NDCG@10": 0.14138299108613236,
+        "Recall@20": 0.2575230417929021,
+        "NDCG@20": 0.16599827482338234
+    },
+    "patience_reference_ndcg20": 0.16594073889285593,
+    "final_patience_counter": 40,
+    "optimizer_updates_per_epoch": 95,
+    "total_optimizer_updates": 14250,
+    "total_training_time_seconds": 1355.8703589439392,
+    "early_stopping": true,
+    "best_checkpoint": "experiments/results/lightgcn_sparsity_v2/S60/best_model.pt",
+    "last_checkpoint": "experiments/results/lightgcn_sparsity_v2/S60/last_checkpoint.pt",
+    "history": "experiments/results/lightgcn_sparsity_v2/S60/training_history.csv"
+}

@@ -1,0 +1,35 @@
+{
+    "model": "Content-Based Recommendation",
+    "method": "Mean aggregation of pretrained content embeddings from each user's Standard training-positive games",
+    "similarity": "Cosine similarity",
+    "user_profile_formula": "normalize(mean(game_embeddings[item_idx] for content-bearing training interactions of each user))",
+    "content_embedding_file": "data/processed/content_embeddings/game_embeddings.npy",
+    "content_features_file": "data/processed/content_embeddings/content_features.csv",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "num_users": 68403,
+    "num_items": 10050,
+    "content_eligible_items": 8891,
+    "missing_content_items": 1159,
+    "train_file": "data/splits/standard/train.csv",
+    "validation_file": "data/splits/standard/validation.csv",
+    "training_interactions": 2590328,
+    "validation_interactions": 328034,
+    "evaluation": "Full ranking",
+    "candidate_policy": "Only games with non-zero content embeddings are eligible; validation targets without content remain in metric denominators.",
+    "seen_item_masking": "Standard training interactions",
+    "top_k": [
+        10,
+        20
+    ],
+    "profile_statistics": {
+        "training_interactions": 2590328,
+        "training_interactions_with_content": 2404598,
+        "users_with_content_history": 67912,
+        "users_with_valid_profiles": 67912,
+        "users_without_valid_profiles": 491
+    },
+    "input_embedding_sha256": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+    "seed": 42,
+    "device": "cuda"
+}

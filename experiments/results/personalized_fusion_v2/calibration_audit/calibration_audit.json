@@ -1,0 +1,110 @@
+{
+    "audit": "Personalized Fusion V2 Post-Training Calibration Audit",
+    "checkpoint_epoch": 29,
+    "best_validation_ndcg20": 0.266183152888132,
+    "sampled_warm_pairs": 50000,
+    "stored_calibration": {
+        "cf_center": 0.0012388786999508739,
+        "cf_scale": 0.0019522483926266432,
+        "semantic_center": 0.5197698473930359,
+        "semantic_scale": 0.19608458876609802,
+        "method": "fixed pooled mean/std from initialized warm BPR positive and negative scores",
+        "sampled_pairs": 50000
+    },
+    "post_training_raw_score_distributions": {
+        "cf_positive_raw": {
+            "mean": 0.014424225797100808,
+            "std": 0.009579484175670476,
+            "min": -0.024469681084156036,
+            "p10": 0.004478172911331058,
+            "median": 0.012379374355077744,
+            "p90": 0.02684511449187994,
+            "max": 0.08602488040924072
+        },
+        "cf_negative_raw": {
+            "mean": 0.0021948031893918598,
+            "std": 0.0034571046983627946,
+            "min": -0.03099571168422699,
+            "p10": -0.00022787465131841598,
+            "median": 0.0010890471749007702,
+            "p90": 0.0058700380846858,
+            "max": 0.05255098640918732
+        },
+        "semantic_positive_raw": {
+            "mean": 0.5734002655357122,
+            "std": 0.18191076800389852,
+            "min": 0.0,
+            "p10": 0.43247807025909424,
+            "median": 0.6194735169410706,
+            "p90": 0.7168126344680786,
+            "max": 1.0000001192092896
+        },
+        "semantic_negative_raw": {
+            "mean": 0.4661394201755524,
+            "std": 0.195075268545577,
+            "min": 0.0,
+            "p10": 0.0,
+            "median": 0.5210785567760468,
+            "p90": 0.6465733528137206,
+            "max": 0.797035813331604
+        }
+    },
+    "post_training_calibrated_score_distributions": {
+        "cf_positive_calibrated": {
+            "mean": 6.753928977418253,
+            "std": 4.906898230577055,
+            "min": -13.168693542480469,
+            "p10": 1.6592632532119753,
+            "median": 5.7064948081970215,
+            "p90": 13.116279697418213,
+            "max": 43.429927825927734
+        },
+        "cf_negative_calibrated": {
+            "mean": 0.48965309500877446,
+            "std": 1.7708323770467902,
+            "min": -16.511520385742188,
+            "p10": -0.751314914226532,
+            "median": -0.07674818858504295,
+            "p90": 2.372218346595763,
+            "max": 26.28359603881836
+        },
+        "semantic_positive_calibrated": {
+            "mean": 0.2735065418870548,
+            "std": 0.9277157902037263,
+            "min": -2.650743007659912,
+            "p10": -0.4451740801334381,
+            "median": 0.508472740650177,
+            "p90": 1.0048866987228393,
+            "max": 2.4490973949432373
+        },
+        "semantic_negative_calibrated": {
+            "mean": -0.27350659312054465,
+            "std": 0.9948526359415645,
+            "min": -2.650743007659912,
+            "p10": -2.650743007659912,
+            "median": 0.006674208212643862,
+            "p90": 0.6466775596141814,
+            "max": 1.41401207447052
+        }
+    },
+    "positive_negative_margins": {
+        "cf_raw": 0.012229423969984055,
+        "semantic_raw": 0.10726083815097809,
+        "cf_calibrated": 6.264276027679443,
+        "semantic_calibrated": 0.5470131039619446
+    },
+    "warm_pairwise_win_rates": {
+        "cf_raw": 0.94908,
+        "semantic_raw": 0.71888
+    },
+    "gate": {
+        "mean": 0.8266257047653198,
+        "std": 0.048721082508563995,
+        "p10": 0.794918417930603,
+        "median": 0.8407601714134216,
+        "p90": 0.8502731919288635,
+        "correlation_with_warm_history_count": 0.2369026960523112,
+        "correlation_with_profile_norm": 0.8541865002998276
+    },
+    "interpretation_note": "This is a post-training diagnostic on sampled warm BPR pairs. It does not measure cold-item ranking quality or establish causality."
+}

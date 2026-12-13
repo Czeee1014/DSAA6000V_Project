@@ -1,0 +1,37 @@
+{
+    "model": "Cold-Start Content-Based",
+    "protocol": "Strict Item Cold-Start",
+    "profile_method": "Mean of content-bearing item embeddings from warm_train only",
+    "profile_source": "data/splits/cold_start_rebalanced/warm_train.csv",
+    "content_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "content_dimension": 384,
+    "num_users": 68403,
+    "num_items": 10050,
+    "candidate_count": 890,
+    "candidate_file": "data/splits/cold_start_rebalanced/cold_test_candidates.csv",
+    "test_interaction_file": "data/splits/cold_start_rebalanced/cold_test_interactions_content.csv",
+    "top_k": [
+        10,
+        20
+    ],
+    "evaluation": "Full ranking over cold-test content-eligible items",
+    "users_without_valid_profile_policy": "Retain users in macro-average with zero metrics",
+    "seed": 42,
+    "protocol_checks": {
+        "protocol": "Strict Item Cold-Start",
+        "warm_items": 8040,
+        "cold_validation_items": 1005,
+        "cold_test_items": 1005,
+        "cold_test_candidates_with_content": 890,
+        "cold_test_items_without_content": 115,
+        "warm_training_interactions": 2621841,
+        "cold_test_content_interactions": 292617,
+        "test_users": 53919,
+        "unique_test_target_items": 890,
+        "targets_outside_candidates": 0,
+        "warm_validation_overlap": 0,
+        "warm_test_overlap": 0,
+        "validation_test_overlap": 0,
+        "test_users_without_warm_history": 0
+    }
+}

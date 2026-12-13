@@ -1,0 +1,153 @@
+{
+    "comparison": "Matched Strict Item Cold-Start Test Comparison",
+    "protocol": {
+        "protocol": "Strict Item Cold-Start",
+        "content_based_candidate_count": 890,
+        "enhanced_candidate_count": 890,
+        "same_candidate_count": true,
+        "content_based_users": 53919,
+        "enhanced_users": 53919,
+        "same_user_set": true,
+        "same_per_user_ground_truth_counts": true,
+        "test_interactions": 292617,
+        "all_targets_inside_candidate_set": true,
+        "content_based_profile_source": "data/splits/cold_start_rebalanced/warm_train.csv",
+        "content_based_profile_is_warm_only": true,
+        "enhanced_checkpoint_epoch": 2
+    },
+    "metric_comparison": {
+        "Recall@10": {
+            "content_based": 0.08952085440941039,
+            "content_enhanced_lightgcn": 0.03999722412748002,
+            "random_expected": 0.011235955056179775,
+            "enhanced_minus_content_based": -0.049523630281930374,
+            "relative_change_percent": -55.32077481682801,
+            "direction": "content_based_better_than_enhanced",
+            "enhanced_above_random_expectation": true
+        },
+        "NDCG@10": {
+            "content_based": 0.06588911016338736,
+            "content_enhanced_lightgcn": 0.03197072075690236,
+            "random_expected": 0.008966970120181739,
+            "enhanced_minus_content_based": -0.033918389406485,
+            "relative_change_percent": -51.477989795850135,
+            "direction": "content_based_better_than_enhanced",
+            "enhanced_above_random_expectation": true
+        },
+        "Recall@20": {
+            "content_based": 0.15500571985500225,
+            "content_enhanced_lightgcn": 0.06449241917827847,
+            "random_expected": 0.02247191011235955,
+            "enhanced_minus_content_based": -0.09051330067672378,
+            "relative_change_percent": -58.393523001211236,
+            "direction": "content_based_better_than_enhanced",
+            "enhanced_above_random_expectation": true
+        },
+        "NDCG@20": {
+            "content_based": 0.08874298890685366,
+            "content_enhanced_lightgcn": 0.040897629075038744,
+            "random_expected": 0.012936131400078644,
+            "enhanced_minus_content_based": -0.04784535983181491,
+            "relative_change_percent": -53.91452375131778,
+            "direction": "content_based_better_than_enhanced",
+            "enhanced_above_random_expectation": true
+        }
+    },
+    "paired_bootstrap": {
+        "Recall@10": {
+            "mean_difference": -0.04952363028193038,
+            "ci_lower": -0.05146663044594977,
+            "ci_upper": -0.047597557311874296,
+            "confidence_level": 0.95,
+            "bootstrap_repetitions": 10000,
+            "bootstrap_seed": 42,
+            "ci_excludes_zero": true,
+            "positive_user_fraction": 0.09050612956471744,
+            "negative_user_fraction": 0.23162521560117955,
+            "zero_user_fraction": 0.677868654834103
+        },
+        "NDCG@10": {
+            "mean_difference": -0.03391838940648499,
+            "ci_lower": -0.035195743206901046,
+            "ci_upper": -0.032665250110943296,
+            "confidence_level": 0.95,
+            "bootstrap_repetitions": 10000,
+            "bootstrap_seed": 42,
+            "ci_excludes_zero": true,
+            "positive_user_fraction": 0.12561434744709657,
+            "negative_user_fraction": 0.2522487434855988,
+            "zero_user_fraction": 0.6221369090673047
+        },
+        "Recall@20": {
+            "mean_difference": -0.0905133006767238,
+            "ci_lower": -0.09284587606667251,
+            "ci_upper": -0.08824094792635379,
+            "confidence_level": 0.95,
+            "bootstrap_repetitions": 10000,
+            "bootstrap_seed": 42,
+            "ci_excludes_zero": true,
+            "positive_user_fraction": 0.10563994139357184,
+            "negative_user_fraction": 0.35401250023182923,
+            "zero_user_fraction": 0.5403475583745989
+        },
+        "NDCG@20": {
+            "mean_difference": -0.047845359831814926,
+            "ci_lower": -0.049107354891458746,
+            "ci_upper": -0.046599253088209655,
+            "confidence_level": 0.95,
+            "bootstrap_repetitions": 10000,
+            "bootstrap_seed": 42,
+            "ci_excludes_zero": true,
+            "positive_user_fraction": 0.15514011758378307,
+            "negative_user_fraction": 0.3942766000853132,
+            "zero_user_fraction": 0.4505832823309038
+        }
+    },
+    "json_csv_consistency_checks": {
+        "Recall@10": {
+            "content_based_json": 0.0895208544094104,
+            "content_based_per_user_recomputed": 0.08952085440941039,
+            "content_based_abs_difference": 1.3877787807814457e-17,
+            "enhanced_json": 0.03999722412748002,
+            "enhanced_per_user_recomputed": 0.03999722412748002,
+            "enhanced_abs_difference": 0.0
+        },
+        "NDCG@10": {
+            "content_based_json": 0.06588911016338736,
+            "content_based_per_user_recomputed": 0.06588911016338736,
+            "content_based_abs_difference": 0.0,
+            "enhanced_json": 0.03197072075690236,
+            "enhanced_per_user_recomputed": 0.03197072075690236,
+            "enhanced_abs_difference": 0.0
+        },
+        "Recall@20": {
+            "content_based_json": 0.15500571985500225,
+            "content_based_per_user_recomputed": 0.15500571985500225,
+            "content_based_abs_difference": 0.0,
+            "enhanced_json": 0.06449241917827847,
+            "enhanced_per_user_recomputed": 0.06449241917827847,
+            "enhanced_abs_difference": 0.0
+        },
+        "NDCG@20": {
+            "content_based_json": 0.08874298890685368,
+            "content_based_per_user_recomputed": 0.08874298890685366,
+            "content_based_abs_difference": 2.7755575615628914e-17,
+            "enhanced_json": 0.04089762907503875,
+            "enhanced_per_user_recomputed": 0.040897629075038744,
+            "enhanced_abs_difference": 6.938893903907228e-18
+        }
+    },
+    "random_ranking_expectation": {
+        "Recall@10": 0.011235955056179775,
+        "NDCG@10": 0.008966970120181739,
+        "Recall@20": 0.02247191011235955,
+        "NDCG@20": 0.012936131400078644
+    },
+    "input_sha256": {
+        "content_based_results": "9c9df947c1aedc45d6c26370421ee8775873bbbf26540569c146b34a49fd0257",
+        "content_based_user_metrics": "92559b03f7bfcd177b6e1c1b2c3adcb09d158923d9fa4dec1df3f897c6b3c1aa",
+        "enhanced_results": "84b4fb313d4b4d16c5981c694bc1124aec7ea2813566bb80109a629184c5cd18",
+        "enhanced_user_metrics": "03e130c848a1b29ac75566f36d5d4c6dbc06452869626e2e9fe64452531a428e"
+    },
+    "interpretation": "The comparison is paired by user and uses identical test target counts and candidate catalog size. Bootstrap intervals quantify user-level metric differences; they do not establish causality."
+}

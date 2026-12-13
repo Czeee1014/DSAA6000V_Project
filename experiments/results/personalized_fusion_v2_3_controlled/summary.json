@@ -1,0 +1,62 @@
+{
+    "model": "Personalized Fusion LightGCN V2.3 Controlled",
+    "best_epoch": 30,
+    "best_validation_ndcg20": 0.21778476686348436,
+    "best_validation": {
+        "users_evaluated": 54692,
+        "validation_interactions": 290386,
+        "cold_validation_candidates": 890,
+        "gate_mean": 0.8183230757713318,
+        "gate_std": 0.017478061839938164,
+        "gate_p10": 0.8054302930831909,
+        "gate_p50": 0.8221485614776611,
+        "gate_p90": 0.8294440507888794,
+        "Recall@10": 0.23981547976571252,
+        "NDCG@10": 0.1972162335965469,
+        "Recall@20": 0.30541879786541787,
+        "NDCG@20": 0.21778476686348436
+    },
+    "last_epoch": 40,
+    "last_gate_mean": 0.8266983032226562,
+    "last_gate_std": 0.017659593373537064,
+    "total_training_time_seconds": 449.24106884002686,
+    "early_stopping": true,
+    "config": {
+        "model": "Personalized Fusion LightGCN V2.3 Controlled",
+        "protocol": "Strict Item Cold-Start",
+        "controlled_change_vs_v2": "calibration estimated from the same model instance; V2-matched four optimizer updates and 16,384 pairs per epoch",
+        "calibration": {
+            "cf_center": 0.0012388786999508739,
+            "cf_scale": 0.0019522483926266432,
+            "semantic_center": 0.5197698473930359,
+            "semantic_scale": 0.19608458876609802,
+            "sampled_pairs": 50000,
+            "method": "fixed pooled warm positive/negative mean-std from same initialized model instance"
+        },
+        "calibration_policy": "fixed after initialization; no per-epoch refresh",
+        "gate_inputs": [
+            "LightGCN user embedding",
+            "projected warm-history semantic profile",
+            "normalized log1p warm-history count",
+            "profile validity"
+        ],
+        "optimizer": "Adam",
+        "learning_rate": 0.0003,
+        "weight_decay": 1e-06,
+        "bpr_regularization": 1e-06,
+        "batch_size": 4096,
+        "samples_per_epoch": 16384,
+        "micro_batches_per_epoch": 4,
+        "optimizer_updates_per_epoch": 4,
+        "max_epochs": 40,
+        "early_stopping_patience": 10,
+        "min_delta": 0.0001,
+        "seed": 42,
+        "train_interactions": 2621841,
+        "validation_interactions": 290386,
+        "warm_items": 8040,
+        "validation_candidates": 890
+    },
+    "best_checkpoint": "experiments/results/personalized_fusion_v2_3_controlled/best_model.pt",
+    "history": "experiments/results/personalized_fusion_v2_3_controlled/training_history.csv"
+}

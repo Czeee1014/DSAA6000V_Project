@@ -1,0 +1,77 @@
+{
+    "model": "Cold-Start Content-Based",
+    "test_results": {
+        "model": "Cold-Start Content-Based",
+        "protocol": "Strict Item Cold-Start",
+        "profile_method": "Mean pooling of warm_train content-bearing items",
+        "profile_source": "data/splits/cold_start_rebalanced/warm_train.csv",
+        "similarity": "Cosine similarity",
+        "users_evaluated": 53919,
+        "users_with_valid_profiles": 53866,
+        "users_without_valid_profiles": 53,
+        "test_interactions": 292617,
+        "cold_test_candidates": 890,
+        "total_validation_test_targets": 292617,
+        "evaluation": "Full ranking over the 890 content-eligible Cold Test candidates",
+        "target_policy": "All targets from cold_test_interactions_content.csv are included; all targets must belong to the cold-test candidate set.",
+        "masking": "No candidate belongs to warm_train; no cold-test interactions are used to build user profiles.",
+        "Recall@10": 0.0895208544094104,
+        "NDCG@10": 0.06588911016338736,
+        "Recall@20": 0.15500571985500225,
+        "NDCG@20": 0.08874298890685368,
+        "score_diagnostics": {
+            "score_min": -0.06717938929796219,
+            "score_max": 0.957023024559021,
+            "score_mean": 0.5148353950851238,
+            "score_std": 0.10761265026750351,
+            "score_values_evaluated": 47987910,
+            "users_with_exact_score_ties": 2910
+        },
+        "profile_statistics": {
+            "profile_method": "Mean of content-bearing warm_train game embeddings",
+            "profile_source": "data/splits/cold_start_rebalanced/warm_train.csv",
+            "training_interactions": 2621841,
+            "training_interactions_with_content": 2429897,
+            "users_with_content_history": 67207,
+            "users_with_valid_nonzero_profile": 67207,
+            "users_without_valid_profile": 1196
+        },
+        "protocol_checks": {
+            "protocol": "Strict Item Cold-Start",
+            "warm_items": 8040,
+            "cold_validation_items": 1005,
+            "cold_test_items": 1005,
+            "cold_test_candidates_with_content": 890,
+            "cold_test_items_without_content": 115,
+            "warm_training_interactions": 2621841,
+            "cold_test_content_interactions": 292617,
+            "test_users": 53919,
+            "unique_test_target_items": 890,
+            "targets_outside_candidates": 0,
+            "warm_validation_overlap": 0,
+            "warm_test_overlap": 0,
+            "validation_test_overlap": 0,
+            "test_users_without_warm_history": 0
+        },
+        "content_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "content_embeddings_sha256": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+        "warm_train_sha256": "1691791fd9729002dad4cef527023cb82181903112d1e81bcf5bb8726bc4de17",
+        "test_interactions_sha256": "f62a252045c35987c88687186f8386688fc37d9a9f67ca7e5747d826e4618745",
+        "rank_summary": {
+            "total_test_targets": 292617,
+            "targets_ranked_top10": 19672,
+            "targets_ranked_11_to_20": 15809,
+            "targets_ranked_21_to_100": 70043,
+            "targets_ranked_below_100": 187093
+        },
+        "runtime_seconds": 34.83185315132141
+    },
+    "rank_summary": {
+        "total_test_targets": 292617,
+        "targets_ranked_top10": 19672,
+        "targets_ranked_11_to_20": 15809,
+        "targets_ranked_21_to_100": 70043,
+        "targets_ranked_below_100": 187093
+    },
+    "user_profiles_file": "experiments/results/cold_start_content_based/user_profiles_warm_only.npy"
+}

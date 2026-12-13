@@ -1,0 +1,34 @@
+{
+    "model": "Calibrated History-Aware Personalized Fusion LightGCN v2",
+    "protocol": "Strict Item Cold-Start",
+    "score": "gate_u * standardized_CF_score + (1-gate_u) * standardized_semantic_score",
+    "gate_inputs": [
+        "LightGCN user embedding",
+        "projected warm-history semantic profile",
+        "normalized log1p warm-history interaction count",
+        "content-profile-validity indicator"
+    ],
+    "calibration": {
+        "cf_center": 0.0012388786999508739,
+        "cf_scale": 0.0019522483926266432,
+        "semantic_center": 0.5197698473930359,
+        "semantic_scale": 0.19608458876609802,
+        "method": "fixed pooled mean/std from initialized warm BPR positive and negative scores",
+        "sampled_pairs": 50000
+    },
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "weight_decay": 1e-06,
+    "bpr_regularization": 1e-06,
+    "batch_size": 4096,
+    "optimizer_updates_per_epoch": 4,
+    "pairs_per_epoch": 16384,
+    "max_epochs": 40,
+    "early_stopping_patience": 10,
+    "min_delta": 0.0001,
+    "seed": 42,
+    "train_interactions": 2621841,
+    "validation_interactions": 290386,
+    "warm_items": 8040,
+    "validation_candidates": 890
+}

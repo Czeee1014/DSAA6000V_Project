@@ -1,0 +1,27 @@
+{
+    "model": "BPR-MF",
+    "seed": 42,
+    "resume_from_epoch": 60,
+    "start_epoch": 61,
+    "maximum_total_epochs": 100,
+    "embedding_dim": 64,
+    "batch_size": 4096,
+    "learning_rate": 0.001,
+    "regularization": 0.0001,
+    "optimizer": "Adam",
+    "optimizer_state_restored": false,
+    "optimizer_state": "Reinitialized",
+    "loss": "BPR",
+    "negative_sampling": "Uniform over train-unobserved items",
+    "early_stopping_patience": 10,
+    "minimum_improvement": 0.0001,
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "evaluation": "Full ranking",
+    "top_k": [
+        10,
+        20
+    ],
+    "device": "cuda"
+}

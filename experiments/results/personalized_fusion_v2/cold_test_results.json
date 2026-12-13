@@ -1,0 +1,49 @@
+{
+    "model": "Calibrated History-Aware Personalized Fusion LightGCN v2",
+    "protocol": "Strict Item Cold-Start",
+    "checkpoint": "experiments/results/personalized_fusion_v2/best_model.pt",
+    "best_epoch": 29,
+    "users_evaluated": 53919,
+    "test_interactions": 292617,
+    "unique_test_target_items": 890,
+    "cold_test_candidates": 890,
+    "evaluation": "Full ranking over cold-test content-eligible candidates",
+    "masking": "All ranked candidates are cold items absent from warm_train",
+    "target_policy": "All targets from cold_test_interactions_content.csv must belong to the candidate set",
+    "gate_statistics": {
+        "mean": 0.8388791084289551,
+        "std": 0.018646344542503357,
+        "p10": 0.824285089969635,
+        "p50": 0.8433487415313721,
+        "p90": 0.850857675075531
+    },
+    "Recall@10": 0.07630368552223599,
+    "NDCG@10": 0.05585664067564746,
+    "Recall@20": 0.11604250581452571,
+    "NDCG@20": 0.06954044690639416,
+    "best_validation_ndcg20": 0.266183152888132,
+    "content_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "protocol_checks": {
+        "warm_items": 8040,
+        "cold_validation_items": 1005,
+        "cold_test_items": 1005,
+        "cold_test_candidates": 890,
+        "test_users": 53919,
+        "test_interactions": 292617,
+        "targets_outside_candidates": 0,
+        "warm_test_overlap": 0,
+        "validation_test_overlap": 0,
+        "test_users_without_warm_history": 0
+    },
+    "rank_summary": {
+        "total_test_targets": 292617,
+        "targets_ranked_top10": 17273,
+        "targets_ranked_11_to_20": 10796,
+        "targets_ranked_21_to_100": 58547,
+        "targets_ranked_below_100": 206001
+    },
+    "runtime_seconds": 33.72424912452698,
+    "evaluation_status": "Exploratory test evaluation; this test set has been inspected in previous model diagnostics and is not an untouched confirmatory set.",
+    "training_summary_best_epoch": 29,
+    "training_summary_best_validation_ndcg20": 0.266183152888132
+}

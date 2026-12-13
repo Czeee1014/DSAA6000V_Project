@@ -1,0 +1,61 @@
+{
+    "audit": "Cold-Start Recommendation Exposure Concentration",
+    "checkpoint_epoch": 2,
+    "users_scored": 53919,
+    "candidate_count": 890,
+    "exposure": {
+        "content_based_top10": {
+            "total_exposures": 539190,
+            "items_with_at_least_one_exposure": 629,
+            "top1_item_exposure_share": 0.09435264007121794,
+            "top10_items_exposure_share": 0.5666536842300488,
+            "hhi": 0.04193149610266123,
+            "gini": 0.9618890216306565,
+            "max_exposure_count": 50874
+        },
+        "content_based_top20": {
+            "total_exposures": 1078380,
+            "items_with_at_least_one_exposure": 730,
+            "top1_item_exposure_share": 0.04864519000723307,
+            "top10_items_exposure_share": 0.37197091934197596,
+            "hhi": 0.022366863024261982,
+            "gini": 0.9404894899569496,
+            "max_exposure_count": 52458
+        },
+        "enhanced_top10": {
+            "total_exposures": 539190,
+            "items_with_at_least_one_exposure": 23,
+            "top1_item_exposure_share": 0.09998701756338212,
+            "top10_items_exposure_share": 0.9998516292957956,
+            "hhi": 0.09997033016562162,
+            "gini": 0.9887606857643936,
+            "max_exposure_count": 53912
+        },
+        "enhanced_top20": {
+            "total_exposures": 1078380,
+            "items_with_at_least_one_exposure": 54,
+            "top1_item_exposure_share": 0.04999350878169106,
+            "top10_items_exposure_share": 0.4999350878169106,
+            "hhi": 0.04996787016770608,
+            "gini": 0.9775196523457679,
+            "max_exposure_count": 53912
+        }
+    },
+    "enhanced_score_variability": {
+        "mean_per_user_score_std": 0.027471875375717422,
+        "median_per_user_score_std": 0.02664974518120289,
+        "mean_unique_scores_per_user": 889.9623509338081,
+        "users_with_fewer_than_20_unique_scores": 0,
+        "mean_top10_score_margin": 0.0005269872459398633,
+        "mean_top20_score_margin": 0.00014274468792512568,
+        "user_embedding_norm_mean": 0.5857972502708435,
+        "user_embedding_norm_std": 0.2128501832485199
+    },
+    "candidate_embedding_norm": {
+        "mean": 0.16819055378437042,
+        "median": 0.16902436316013336,
+        "min": 0.043282534927129745,
+        "max": 0.2939110994338989
+    },
+    "interpretation_note": "Post-hoc descriptive audit on an already-used test set. It diagnoses ranking concentration, not causal effects."
+}

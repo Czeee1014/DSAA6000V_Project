@@ -1,0 +1,96 @@
+{
+    "validation": {
+        "split": "validation",
+        "partition_items": 1005,
+        "items_with_all_interactions": 1005,
+        "items_with_content_interactions": 890,
+        "all_interaction_frequency": {
+            "n_items": 1005,
+            "total_interactions": 311729,
+            "mean": 310.1781094527363,
+            "median": 24.0,
+            "std": 1409.342347993972,
+            "min": 1,
+            "max": 34250,
+            "p10": 1.0,
+            "p25": 5.0,
+            "p50": 24.0,
+            "p75": 113.0,
+            "p90": 559.8000000000003,
+            "p95": 1407.3999999999994,
+            "p99": 5267.400000000016,
+            "gini": 0.87567248941464,
+            "top_10_items_interaction_share": 0.3194345088201611
+        },
+        "content_interaction_frequency": {
+            "n_items": 1005,
+            "total_interactions": 290386,
+            "mean": 288.9412935323383,
+            "median": 17.0,
+            "std": 1398.4849974511126,
+            "min": 0,
+            "max": 34250,
+            "p10": 0.0,
+            "p25": 2.0,
+            "p50": 17.0,
+            "p75": 93.0,
+            "p90": 480.4000000000001,
+            "p95": 1324.5999999999988,
+            "p99": 5267.400000000016,
+            "gini": 0.8903425952891044,
+            "top_10_items_interaction_share": 0.34291253710578334
+        }
+    },
+    "test": {
+        "split": "test",
+        "partition_items": 1005,
+        "items_with_all_interactions": 1005,
+        "items_with_content_interactions": 890,
+        "all_interaction_frequency": {
+            "n_items": 1005,
+            "total_interactions": 311832,
+            "mean": 310.2805970149254,
+            "median": 24.0,
+            "std": 1364.4787027361544,
+            "min": 1,
+            "max": 28096,
+            "p10": 1.0,
+            "p25": 5.0,
+            "p50": 24.0,
+            "p75": 115.0,
+            "p90": 556.4000000000001,
+            "p95": 1430.3999999999983,
+            "p99": 5205.840000000005,
+            "gini": 0.8774684774133387,
+            "top_10_items_interaction_share": 0.344259088226994
+        },
+        "content_interaction_frequency": {
+            "n_items": 1005,
+            "total_interactions": 292617,
+            "mean": 291.1611940298507,
+            "median": 17.0,
+            "std": 1357.6253829698921,
+            "min": 0,
+            "max": 28096,
+            "p10": 0.0,
+            "p25": 2.0,
+            "p50": 17.0,
+            "p75": 94.0,
+            "p90": 490.0,
+            "p95": 1310.5999999999997,
+            "p99": 5205.840000000005,
+            "gini": 0.8925613919079219,
+            "top_10_items_interaction_share": 0.3668652197240762
+        }
+    },
+    "candidate_counts": {
+        "validation_content_eligible_candidates": 890,
+        "test_content_eligible_candidates": 890,
+        "candidate_item_overlap": 0
+    },
+    "full_partition_item_overlap": 0,
+    "item_frequency_comparison": {
+        "validation_minus_test_total_interactions": -103,
+        "validation_minus_test_content_interactions": -2231
+    }
+}

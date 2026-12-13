@@ -1,0 +1,163 @@
+{
+    "audit": "Strict Item Cold-Start Checkpoint Audit",
+    "checkpoint": "experiments/results/cold_start_lightgcn/best_model.pt",
+    "checkpoint_epoch": 2,
+    "checkpoint_best_ndcg20": 0.12338802637991833,
+    "protocol": {
+        "warm_items": 8040,
+        "cold_validation_items": 1005,
+        "cold_test_items": 1005,
+        "validation_candidates": 890,
+        "validation_users": 54692,
+        "validation_interactions": 290386,
+        "warm_validation_overlap": 0,
+        "warm_test_overlap": 0,
+        "validation_test_overlap": 0,
+        "validation_targets_outside_candidates": 0,
+        "cold_validation_graph_edges": 0,
+        "cold_test_graph_edges": 0
+    },
+    "checkpoint_buffer_checks": {
+        "content_embeddings": true,
+        "content_mask": true,
+        "warm_item_mask": true
+    },
+    "independent_validation_metrics_run_1": {
+        "Recall@10": 0.03473272713075849,
+        "NDCG@10": 0.03911272946594517,
+        "Recall@20": 0.2783532536284393,
+        "NDCG@20": 0.12338802637991833
+    },
+    "independent_validation_metrics_run_2": {
+        "Recall@10": 0.03473272713075849,
+        "NDCG@10": 0.03911272946594517,
+        "Recall@20": 0.2783532536284393,
+        "NDCG@20": 0.12338802637991833
+    },
+    "reproducibility": {
+        "Recall@10": {
+            "run_1": 0.03473272713075849,
+            "run_2": 0.03473272713075849,
+            "absolute_difference": 0.0,
+            "deterministic_within_1e-8": true
+        },
+        "NDCG@10": {
+            "run_1": 0.03911272946594517,
+            "run_2": 0.03911272946594517,
+            "absolute_difference": 0.0,
+            "deterministic_within_1e-8": true
+        },
+        "Recall@20": {
+            "run_1": 0.2783532536284393,
+            "run_2": 0.2783532536284393,
+            "absolute_difference": 0.0,
+            "deterministic_within_1e-8": true
+        },
+        "NDCG@20": {
+            "run_1": 0.12338802637991833,
+            "run_2": 0.12338802637991833,
+            "absolute_difference": 0.0,
+            "deterministic_within_1e-8": true
+        }
+    },
+    "checkpoint_metric_reproduction": {
+        "Recall@10": {
+            "checkpoint_stored": 0.03473272713075849,
+            "independently_recomputed": 0.03473272713075849,
+            "absolute_difference": 0.0,
+            "matches_within_1e-6": true
+        },
+        "NDCG@10": {
+            "checkpoint_stored": 0.03911272946594517,
+            "independently_recomputed": 0.03911272946594517,
+            "absolute_difference": 0.0,
+            "matches_within_1e-6": true
+        },
+        "Recall@20": {
+            "checkpoint_stored": 0.2783532536284393,
+            "independently_recomputed": 0.2783532536284393,
+            "absolute_difference": 0.0,
+            "matches_within_1e-6": true
+        },
+        "NDCG@20": {
+            "checkpoint_stored": 0.12338802637991833,
+            "independently_recomputed": 0.12338802637991833,
+            "absolute_difference": 0.0,
+            "matches_within_1e-6": true
+        }
+    },
+    "relevant_rank_summary": {
+        "total_validation_targets": 290386,
+        "targets_ranked_top10": 12685,
+        "targets_ranked_11_to_20": 43015,
+        "targets_ranked_21_to_100": 47669,
+        "targets_ranked_below_100": 187017,
+        "macro_recall_at_10_from_rank_counts": 0.03473272713075849,
+        "macro_recall_at_20_from_rank_counts": 0.2783532536284393
+    },
+    "score_diagnostics": {
+        "score_min": -0.3487947881221771,
+        "score_max": 0.5836246013641357,
+        "score_mean": 0.10576513673843063,
+        "score_std": 0.042809289676014425,
+        "score_values_evaluated": 48675880,
+        "users_with_exact_score_ties": 1982,
+        "users_evaluated": 54692
+    },
+    "representation_diagnostics": {
+        "content_gate": 0.11006200313568115,
+        "warm_collaborative_item_embeddings": {
+            "frobenius_norm": 101.05510711669922,
+            "mean_row_l2_norm": 1.020336389541626,
+            "median_row_l2_norm": 1.1214087009429932,
+            "min_row_l2_norm": 0.05902634188532829,
+            "max_row_l2_norm": 2.1145849227905273
+        },
+        "warm_projected_content_contribution": {
+            "frobenius_norm": 57.93033218383789,
+            "mean_row_l2_norm": 0.5890059471130371,
+            "median_row_l2_norm": 0.6464933156967163,
+            "min_row_l2_norm": 0.0,
+            "max_row_l2_norm": 1.1396119594573975
+        },
+        "cold_validation_content_contribution": {
+            "frobenius_norm": 20.395904541015625,
+            "mean_row_l2_norm": 0.5864763855934143,
+            "median_row_l2_norm": 0.6462199687957764,
+            "min_row_l2_norm": 0.0,
+            "max_row_l2_norm": 1.1205798387527466
+        },
+        "cold_test_content_contribution": {
+            "frobenius_norm": 20.69536018371582,
+            "mean_row_l2_norm": 0.595779538154602,
+            "median_row_l2_norm": 0.6488423943519592,
+            "min_row_l2_norm": 0.0,
+            "max_row_l2_norm": 1.1756443977355957
+        },
+        "warm_content_to_cf_frobenius_ratio": 0.5732548689195835,
+        "cold_validation_content_frobenius_norm": 20.395904541015625,
+        "final_user_embeddings": {
+            "frobenius_norm": 163.00942993164062,
+            "mean_row_l2_norm": 0.5857971906661987,
+            "median_row_l2_norm": 0.5696642398834229,
+            "min_row_l2_norm": 0.014702624641358852,
+            "max_row_l2_norm": 2.0847079753875732
+        },
+        "final_item_embeddings": {
+            "frobenius_norm": 160.60340881347656,
+            "mean_row_l2_norm": 0.7907468676567078,
+            "median_row_l2_norm": 0.23520587384700775,
+            "min_row_l2_norm": 0.0,
+            "max_row_l2_norm": 22.065162658691406
+        },
+        "cold_isolation_expected_final_scale": 0.25,
+        "cold_validation_final_embedding_isolation_max_abs_error": 0.0
+    },
+    "input_sha256": {
+        "checkpoint": "bc33c7962fb5decf32ce37529b874b9f9bbbb0bd14f0779a90ca984b2f029ce7",
+        "content_embeddings": "3f7a0a942cdd66b0dc2113f3d70b08608f0652a16c4bcf9ecf70b3627e61cd12",
+        "warm_train": "1691791fd9729002dad4cef527023cb82181903112d1e81bcf5bb8726bc4de17",
+        "validation_interactions": "2b3ad5a6843d11ff8355e842a1cdf49db9f3e1d5db23fd3d85cd106b8afccc73"
+    },
+    "runtime_seconds": 62.5103325843811
+}

@@ -1,0 +1,20 @@
+{
+    "model": "BPR-MF",
+    "split": "S80",
+    "train_interactions": 2072262,
+    "last_epoch": 100,
+    "best_epoch": 94,
+    "best_validation_ndcg20": 0.21174243755516925,
+    "best_validation": {
+        "users_evaluated": 63272,
+        "Recall@10": 0.23209250510805585,
+        "NDCG@10": 0.1801229042446904,
+        "Recall@20": 0.3266762045810438,
+        "NDCG@20": 0.21174243755516925
+    },
+    "total_optimizer_updates": 50600,
+    "total_training_time_seconds": 1382.9344699382782,
+    "early_stopping": false,
+    "best_checkpoint": "experiments/results/bpr_mf_sparsity/S80/best_model.pt",
+    "history": "experiments/results/bpr_mf_sparsity/S80/training_history.csv"
+}

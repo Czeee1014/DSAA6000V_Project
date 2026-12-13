@@ -1,0 +1,2 @@
+model,split,train_interactions,best_epoch,Recall@10,NDCG@10,Recall@20,NDCG@20,total_optimizer_updates,training_time_minutes
+LightGCN,S80,2072262,1,0.18085912436583687,0.14431922881380357,0.24795822109822838,0.16608563556230624,1397,5.996484200159709

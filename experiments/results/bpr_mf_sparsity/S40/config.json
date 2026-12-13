@@ -1,0 +1,25 @@
+{
+    "model": "BPR-MF",
+    "split": "S40",
+    "seed": 42,
+    "num_users": 68403,
+    "num_items": 10050,
+    "embedding_dim": 64,
+    "batch_size": 4096,
+    "learning_rate": 0.001,
+    "regularization": 0.0001,
+    "optimizer": "Adam",
+    "loss": "BPR",
+    "negative_sampling": "Uniform over split-train-unobserved items",
+    "max_epochs": 100,
+    "early_stopping_patience": 10,
+    "minimum_improvement": 0.0001,
+    "evaluation": "Full ranking over all items",
+    "top_k": [
+        10,
+        20
+    ],
+    "train_interactions": 1036131,
+    "validation_interactions": 328034,
+    "device": "cuda"
+}

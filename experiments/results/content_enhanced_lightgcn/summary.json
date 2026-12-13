@@ -1,0 +1,27 @@
+{
+    "model": "Content-Enhanced LightGCN",
+    "version": "v1",
+    "train_interactions": 2590328,
+    "validation_interactions": 328034,
+    "content_eligible_items": 8891,
+    "items_without_content": 1159,
+    "last_epoch": 87,
+    "best_epoch": 81,
+    "best_validation_ndcg20": 0.19441363383765004,
+    "best_validation": {
+        "users_evaluated": 63272,
+        "Recall@10": 0.20302461185267154,
+        "NDCG@10": 0.17111802158093087,
+        "Recall@20": 0.27795538792853125,
+        "NDCG@20": 0.19441363383765004
+    },
+    "final_content_gate": 0.12070399522781372,
+    "final_patience_counter": 15,
+    "optimizer_updates_per_epoch": 159,
+    "total_optimizer_updates": 13833,
+    "total_training_time_seconds": 4116.092736244202,
+    "early_stopping": true,
+    "best_checkpoint": "experiments/results/content_enhanced_lightgcn/best_model.pt",
+    "last_checkpoint": "experiments/results/content_enhanced_lightgcn/last_checkpoint.pt",
+    "history": "experiments/results/content_enhanced_lightgcn/training_history.csv"
+}

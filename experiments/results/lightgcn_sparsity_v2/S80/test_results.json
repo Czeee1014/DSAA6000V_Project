@@ -1,0 +1,15 @@
+{
+    "users_evaluated": 63273,
+    "test_interactions": 327990,
+    "evaluation": "Full ranking over all 10050 items",
+    "masking": "Only this split's training interactions excluded",
+    "Recall@10": 0.1921092232814723,
+    "NDCG@10": 0.15456269174481377,
+    "Recall@20": 0.26737809809535307,
+    "NDCG@20": 0.17900385248135794,
+    "model": "LightGCN",
+    "split": "S80",
+    "train_interactions": 2072262,
+    "best_epoch": 107,
+    "best_validation_ndcg20": 0.17879607131682523
+}

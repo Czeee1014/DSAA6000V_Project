@@ -1,0 +1,8 @@
+Model,Validation_NDCG20,Test_NDCG20
+Global-Gate,0.123388,0.040898
+Personalized V1,0.056121,
+Personalized V2,0.266183,0.06954
+Personalized V2.1,0.05383,
+Personalized V2.2,0.05242,
+Personalized V2.3,0.217785,
+Personalized V2.4,0.05242,

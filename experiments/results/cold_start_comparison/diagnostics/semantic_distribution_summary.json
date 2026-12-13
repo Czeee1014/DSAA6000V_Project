@@ -1,0 +1,99 @@
+{
+    "audit": "Cold Item Semantic Distribution Audit",
+    "method": "Cosine geometry of fixed MiniLM embeddings; content-eligible cold candidates only.",
+    "warm_partition_items": 8040,
+    "warm_content_eligible_items": 7111,
+    "validation_partition_items": 1005,
+    "validation_candidates": 890,
+    "test_partition_items": 1005,
+    "test_candidates": 890,
+    "validation_test_candidate_overlap": 0,
+    "validation_test_centroid_cosine": 0.9979471564292908,
+    "validation": {
+        "candidate_items": 890,
+        "embedding_norm": {
+            "mean": 1.0000000002009146,
+            "std": 1.9878358394318605e-08,
+            "min": 0.9999999403953552,
+            "p10": 1.0,
+            "median": 1.0,
+            "p90": 1.0,
+            "max": 1.0000001192092896
+        },
+        "centroid_cosine_to_warm": 0.9988522529602051,
+        "max_similarity_to_nearest_warm_item": {
+            "mean": 0.6805098560418975,
+            "std": 0.09275908512270248,
+            "min": 0.4312289357185364,
+            "p10": 0.5751391112804413,
+            "median": 0.6672145426273346,
+            "p90": 0.8136422574520111,
+            "max": 1.0000003576278687
+        },
+        "mean_top10_warm_similarity": {
+            "mean": 0.6137308687306522,
+            "std": 0.0680278372111489,
+            "min": 0.41131576895713806,
+            "p10": 0.5307747602462769,
+            "median": 0.6118941009044647,
+            "p90": 0.7023364901542664,
+            "max": 0.8459669947624207
+        },
+        "within_split_pairwise_cosine_sample": {
+            "mean": 0.3126069825377874,
+            "std": 0.1019509846906536,
+            "min": -0.1045667976140976,
+            "p10": 0.18311886042356493,
+            "median": 0.3124717175960541,
+            "p90": 0.4405563652515411,
+            "max": 0.9474613666534424
+        }
+    },
+    "test": {
+        "candidate_items": 890,
+        "embedding_norm": {
+            "mean": 1.000000000803658,
+            "std": 2.0747769779182155e-08,
+            "min": 0.9999998807907104,
+            "p10": 1.0,
+            "median": 1.0,
+            "p90": 1.0,
+            "max": 1.0000001192092896
+        },
+        "centroid_cosine_to_warm": 0.9988730549812317,
+        "max_similarity_to_nearest_warm_item": {
+            "mean": 0.6882094199402948,
+            "std": 0.09679157967429346,
+            "min": 0.47345688939094543,
+            "p10": 0.5761461198329926,
+            "median": 0.6723076701164246,
+            "p90": 0.8237158179283142,
+            "max": 0.9999999403953552
+        },
+        "mean_top10_warm_similarity": {
+            "mean": 0.6178293160508188,
+            "std": 0.07072205688908134,
+            "min": 0.43241363763809204,
+            "p10": 0.5335322022438049,
+            "median": 0.6123325228691101,
+            "p90": 0.7161027371883393,
+            "max": 0.8522882461547852
+        },
+        "within_split_pairwise_cosine_sample": {
+            "mean": 0.3179128921424132,
+            "std": 0.10265589287571997,
+            "min": -0.0770963653922081,
+            "p10": 0.18742260336875918,
+            "median": 0.3172004222869873,
+            "p90": 0.44814611673355104,
+            "max": 0.8959349393844604
+        }
+    },
+    "test_minus_validation": {
+        "centroid_cosine_to_warm": 2.0802021026611328e-05,
+        "mean_nearest_warm_similarity": 0.007699563898397321,
+        "mean_top10_warm_similarity": 0.0040984473201666205,
+        "within_split_pairwise_cosine": 0.005305909604625791
+    },
+    "interpretation_note": "Descriptive semantic geometry only; does not establish a causal explanation for recommendation performance."
+}

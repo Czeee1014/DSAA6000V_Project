@@ -1,0 +1,85 @@
+{
+    "model": "Cold-Start Content-Enhanced LightGCN",
+    "validation_checkpoint": {
+        "best_epoch": 2,
+        "best_validation_ndcg20": 0.12338802637991833,
+        "best_validation_metrics": {
+            "protocol": "Strict Item Cold-Start",
+            "candidate_policy": "Rank only cold-validation content-eligible items",
+            "users_evaluated": 54692,
+            "validation_interactions": 290386,
+            "cold_validation_candidates": 890,
+            "graph_node_universe_items": 10050,
+            "evaluation": "Full ranking over cold-validation candidate catalog",
+            "Recall@10": 0.03473272713075849,
+            "NDCG@10": 0.03911272946594517,
+            "Recall@20": 0.2783532536284393,
+            "NDCG@20": 0.12338802637991833
+        }
+    },
+    "test": {
+        "model": "Cold-Start Content-Enhanced LightGCN",
+        "protocol": "Strict Item Cold-Start",
+        "checkpoint": "experiments/results/cold_start_lightgcn/best_model.pt",
+        "best_epoch": 2,
+        "best_validation_ndcg20": 0.12338802637991833,
+        "content_gate": 0.11006200313568115,
+        "users_evaluated": 53919,
+        "test_interactions": 292617,
+        "unique_test_target_items": 890,
+        "warm_items": 8040,
+        "cold_test_items_total": 1005,
+        "cold_test_candidates_with_content": 890,
+        "cold_test_items_without_content": 115,
+        "evaluation": "Full ranking over the 890 content-eligible Cold Test candidates",
+        "masking": "No cold candidate is in warm training; warm training interactions are not part of the cold candidate catalog",
+        "target_policy": "All targets in cold_test_interactions_content.csv are evaluated; all are required to belong to the cold-test content candidate set",
+        "checkpoint_buffer_checks": {
+            "content_embeddings": true,
+            "content_mask": true,
+            "warm_item_mask": true
+        },
+        "checkpoint_sha256": "bc33c7962fb5decf32ce37529b874b9f9bbbb0bd14f0779a90ca984b2f029ce7",
+        "content_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "protocol_checks": {
+            "warm_items": 8040,
+            "cold_validation_items": 1005,
+            "cold_test_items": 1005,
+            "cold_test_candidates": 890,
+            "test_users": 53919,
+            "test_interactions": 292617,
+            "unique_test_target_items": 890,
+            "targets_outside_candidates": 0,
+            "warm_validation_overlap": 0,
+            "warm_test_overlap": 0,
+            "validation_test_overlap": 0,
+            "cold_validation_graph_edges": 0,
+            "cold_test_graph_edges": 0,
+            "test_users_without_warm_history": 0
+        },
+        "rank_summary": {
+            "total_test_targets": 292617,
+            "targets_ranked_top10": 10853,
+            "targets_ranked_11_to_20": 8527,
+            "targets_ranked_21_to_100": 55595,
+            "targets_ranked_below_100": 217642
+        },
+        "score_diagnostics": {
+            "score_min": -0.19170944392681122,
+            "score_max": 0.6122528910636902,
+            "score_mean": 0.10818092034098684,
+            "score_std": 0.042924176660508254,
+            "score_values_evaluated": 47987910,
+            "users_with_exact_score_ties": 1970,
+            "users_evaluated": 53919
+        },
+        "Recall@10": 0.03999722412748002,
+        "NDCG@10": 0.03197072075690236,
+        "Recall@20": 0.06449241917827847,
+        "NDCG@20": 0.04089762907503875,
+        "runtime_seconds": 34.9030818939209,
+        "training_summary_best_epoch": 2,
+        "training_summary_best_validation_ndcg20": 0.12338802637991833
+    },
+    "interpretation_note": "Metrics apply to the content-eligible cold-test candidate catalog, not to all 1,005 cold-test items."
+}

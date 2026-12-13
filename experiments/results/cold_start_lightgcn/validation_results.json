@@ -1,0 +1,13 @@
+{
+    "protocol": "Strict Item Cold-Start",
+    "candidate_policy": "Rank only cold-validation content-eligible items",
+    "users_evaluated": 54692,
+    "validation_interactions": 290386,
+    "cold_validation_candidates": 890,
+    "graph_node_universe_items": 10050,
+    "evaluation": "Full ranking over cold-validation candidate catalog",
+    "Recall@10": 0.03473272713075849,
+    "NDCG@10": 0.03911272946594517,
+    "Recall@20": 0.2783532536284393,
+    "NDCG@20": 0.12338802637991833
+}

@@ -1,0 +1,18 @@
+{
+    "model": "Content-Based",
+    "profile_method": "Mean of training-positive game embeddings",
+    "similarity": "Cosine similarity",
+    "users_evaluated": 63273,
+    "users_with_valid_profiles": 63095,
+    "users_without_valid_profiles": 178,
+    "test_interactions": 327990,
+    "content_eligible_items": 8891,
+    "total_catalog_items": 10050,
+    "evaluation": "Full ranking over content-eligible catalog items",
+    "masking": "Standard training interactions excluded",
+    "target_policy": "All test targets remain in metric denominators, including targets without content metadata.",
+    "Recall@10": 0.024340432868233237,
+    "NDCG@10": 0.01708798130230233,
+    "Recall@20": 0.03409974873635667,
+    "NDCG@20": 0.020258017547534674
+}

@@ -1,0 +1,56 @@
+[
+    {
+        "experiment": "LG_R1_1e-4",
+        "regularization": 0.0001,
+        "best_epoch": 3,
+        "last_epoch": 13,
+        "best_validation_ndcg20": 0.17863725187189583,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.18795796373178908,
+            "NDCG@10": 0.1570973560790591,
+            "Recall@20": 0.2560821296345996,
+            "NDCG@20": 0.17863725187189583
+        },
+        "total_training_time_seconds": 398.9323740005493,
+        "early_stopping": true,
+        "checkpoint": "experiments/results/lightgcn_tuning/LG_R1_1e-4/best_model.pt",
+        "history": "experiments/results/lightgcn_tuning/LG_R1_1e-4/training_history.csv"
+    },
+    {
+        "experiment": "LG_R2_5e-4",
+        "regularization": 0.0005,
+        "best_epoch": 3,
+        "last_epoch": 13,
+        "best_validation_ndcg20": 0.17863894598080077,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.18795796373178908,
+            "NDCG@10": 0.15709721435685903,
+            "Recall@20": 0.2560838918341554,
+            "NDCG@20": 0.17863894598080077
+        },
+        "total_training_time_seconds": 401.09535694122314,
+        "early_stopping": true,
+        "checkpoint": "experiments/results/lightgcn_tuning/LG_R2_5e-4/best_model.pt",
+        "history": "experiments/results/lightgcn_tuning/LG_R2_5e-4/training_history.csv"
+    },
+    {
+        "experiment": "LG_R3_1e-3",
+        "regularization": 0.001,
+        "best_epoch": 17,
+        "last_epoch": 27,
+        "best_validation_ndcg20": 0.1789440324237499,
+        "best_validation": {
+            "users_evaluated": 63272,
+            "Recall@10": 0.18760584842590883,
+            "NDCG@10": 0.1575036146570317,
+            "Recall@20": 0.2556104384129788,
+            "NDCG@20": 0.1789440324237499
+        },
+        "total_training_time_seconds": 819.9381906986237,
+        "early_stopping": true,
+        "checkpoint": "experiments/results/lightgcn_tuning/LG_R3_1e-3/best_model.pt",
+        "history": "experiments/results/lightgcn_tuning/LG_R3_1e-3/training_history.csv"
+    }
+]

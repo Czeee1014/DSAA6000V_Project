@@ -1,0 +1,60 @@
+{
+    "model": "Calibrated History-Aware Personalized Fusion LightGCN v2",
+    "best_epoch": 29,
+    "best_validation_ndcg20": 0.266183152888132,
+    "best_validation": {
+        "users_evaluated": 54692,
+        "validation_interactions": 290386,
+        "cold_validation_candidates": 890,
+        "gate_mean": 0.8382541537284851,
+        "gate_std": 0.02015129290521145,
+        "gate_p10": 0.8228664398193359,
+        "gate_p50": 0.8432290554046631,
+        "gate_p90": 0.8508232235908508,
+        "Recall@10": 0.23394349042935816,
+        "NDCG@10": 0.2564865415045359,
+        "Recall@20": 0.2732801662107466,
+        "NDCG@20": 0.266183152888132
+    },
+    "last_epoch": 39,
+    "last_gate_mean": 0.8434872627258301,
+    "last_gate_std": 0.02008771151304245,
+    "total_training_time_seconds": 458.39740204811096,
+    "early_stopping": true,
+    "config": {
+        "model": "Calibrated History-Aware Personalized Fusion LightGCN v2",
+        "protocol": "Strict Item Cold-Start",
+        "score": "gate_u * standardized_CF_score + (1-gate_u) * standardized_semantic_score",
+        "gate_inputs": [
+            "LightGCN user embedding",
+            "projected warm-history semantic profile",
+            "normalized log1p warm-history interaction count",
+            "content-profile-validity indicator"
+        ],
+        "calibration": {
+            "cf_center": 0.0012388786999508739,
+            "cf_scale": 0.0019522483926266432,
+            "semantic_center": 0.5197698473930359,
+            "semantic_scale": 0.19608458876609802,
+            "method": "fixed pooled mean/std from initialized warm BPR positive and negative scores",
+            "sampled_pairs": 50000
+        },
+        "optimizer": "Adam",
+        "learning_rate": 0.0003,
+        "weight_decay": 1e-06,
+        "bpr_regularization": 1e-06,
+        "batch_size": 4096,
+        "optimizer_updates_per_epoch": 4,
+        "pairs_per_epoch": 16384,
+        "max_epochs": 40,
+        "early_stopping_patience": 10,
+        "min_delta": 0.0001,
+        "seed": 42,
+        "train_interactions": 2621841,
+        "validation_interactions": 290386,
+        "warm_items": 8040,
+        "validation_candidates": 890
+    },
+    "best_checkpoint": "experiments/results/personalized_fusion_v2/best_model.pt",
+    "history": "experiments/results/personalized_fusion_v2/training_history.csv"
+}
